@@ -166,9 +166,9 @@
     var currentDirection = isAr ? "rtl" : "ltr";
     badge.style.cssText = "margin:12px 0;padding:12px 15px;border:1px solid #00E5FF;border-radius:8px;font-size:13.5px;line-height:1.6;display:flex;align-items:center;gap:12px;background:#0a0a0a;color:#ffffff !important;box-shadow:0 4px 15px rgba(0, 229, 255, 0.1);direction:" + currentDirection + "; text-align:" + (isAr ? "right" : "left") + "; flex-wrap:wrap;";
     if (isAr) {
-      badge.innerHTML = '<img src="' + DEEMA_LOGO_URL + '" alt="deema" style="height:32px !important;width:auto !important;flex-shrink:0;" /><span style="color:#ffffff !important; font-family:\'Cairo\', sans-serif !important; font-weight:700 !important;">قسّطها مع ديما: 2 دفعات (' + p2 + ' د.ك) أو 3 دفعات (' + p3 + ' د.ك) أو 4 دفعات (' + p4 + ' د.ك)</span>';
+      badge.innerHTML = '<img src="' + DEEMA_LOGO_URL + '" alt="deema" style="height:32px !important;width:auto !important;flex-shrink:0;" /><span style="color:#ffffff !important; font-family:\'Cairo\', sans-serif !important; font-weight:600 !important;">قسّطها مع ديما: 2 دفعات (' + p2 + ' د.ك) أو 3 دفعات (' + p3 + ' د.ك) أو 4 دفعات (' + p4 + ' د.ك)</span>';
     } else {
-      badge.innerHTML = '<img src="' + DEEMA_LOGO_URL + '" alt="deema" style="height:32px !important;width:auto !important;flex-shrink:0;" /><span style="color:#ffffff !important; font-family:\'Orbitron\', sans-serif !important; font-weight:700 !important; letter-spacing:0.3px;">Split it with Deema: 2 payments (' + p2 + ' KD), 3 payments (' + p3 + ' KD), or 4 payments (' + p4 + ' KD)</span>';
+      badge.innerHTML = '<img src="' + DEEMA_LOGO_URL + '" alt="deema" style="height:32px !important;width:auto !important;flex-shrink:0;" /><span style="color:#ffffff !important; font-family:\'Cairo\', sans-serif !important; font-weight:600 !important; font-size:14px;">Split it with Deema: 2 payments (' + p2 + ' KD), 3 payments (' + p3 + ' KD), or 4 payments (' + p4 + ' KD)</span>';
     }
     targetPriceEl.insertAdjacentElement("afterend", badge);
   }
