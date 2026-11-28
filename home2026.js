@@ -10,6 +10,13 @@
   bar.innerHTML = '<i></i><b></b>';
   var fill = bar.firstChild, ticking = false;
   function onHome() { return !!document.querySelector('.sch'); }
+  var scroller = null;
+  function metrics() {
+    var el = scroller, d = document.scrollingElement || document.documentElement;
+    if (el && el.scrollHeight - el.clientHeight > 200) return [el.scrollTop, el.scrollHeight - el.clientHeight];
+    var top = window.pageYOffset || d.scrollTop || document.body.scrollTop || 0;
+    return [top, Math.max(d.scrollHeight, document.body.scrollHeight) - window.innerHeight];
+  }
   function upd() {
     ticking = false;
     var show = onHome();
@@ -18,30 +25,32 @@
     if (!show) return;
     var lang = (document.documentElement.lang || '').toLowerCase();
     bar.classList.toggle('rtl', lang.indexOf('en') !== 0);
-    var h = document.documentElement.scrollHeight - window.innerHeight;
-    var p = h > 0 ? Math.min(1, Math.max(0, window.scrollY / h)) : 0;
+    var m = metrics(), p = m[1] > 0 ? Math.min(1, Math.max(0, m[0] / m[1])) : 0;
     fill.style.width = (p * 100).toFixed(2) + '%';
     bar.classList.toggle('full', p > 0.985);
   }
   function req() { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }
+  document.addEventListener('scroll', function (e) { var t = e.target; if (t && t.nodeType === 1 && t !== document.body && t !== document.documentElement) scroller = t; req(); }, { capture: true, passive: true });
   window.addEventListener('scroll', req, { passive: true });
   window.addEventListener('resize', req);
 
   /* 2) عدّاد الأرقام */
   function count(el) {
-    var raw = el.textContent.trim(), m = raw.match(/^([\d,]+)(.*)$/);
-    if (!m) return;
-    var target = parseInt(m[1].replace(/,/g, ''), 10), suf = m[2];
-    if (RM || !target) return;
+    var raw = el.textContent.trim(), m = raw.match(/^([\d,]+(?:\.\d+)?)(.*)$/);
+    if (!m || RM) return;
+    var num = m[1].replace(/,/g, ''), target = parseFloat(num), suf = m[2];
+    if (!target) return;
+    var dec = (num.split('.')[1] || '').length, comma = m[1].indexOf(',') > -1;
+    function fmt(v) { var s = v.toFixed(dec); return comma ? s.replace(/\B(?=(\d{3})+(?!\d))/g, ',') : s; }
     var t0 = null, dur = target > 100 ? 1400 : 1000;
     el.style.minWidth = el.offsetWidth + 'px';
     function step(t) {
       if (!t0) t0 = t;
       var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
-      el.textContent = Math.round(target * e) + suf;
+      el.textContent = fmt(target * e) + suf;
       if (k < 1) requestAnimationFrame(step); else el.textContent = raw;
     }
-    el.textContent = '0' + suf;
+    el.textContent = fmt(0) + suf;
     requestAnimationFrame(step);
   }
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function (es) {
