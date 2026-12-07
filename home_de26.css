@@ -23,3 +23,5 @@ html:not([lang="en"]) .dxr .dx-en,html[lang="en"] .dxr .dx-ar{display:none!impor
 .dxr .dx-shop .dx-h,.dxr .dx-card b,.dxr .dx-card em,.dxr .dx-lab.dk,.dxr .dx-all{color:#15181A!important}
 .dxr .dx-card .ch i{color:#3a4247!important}
 .dxr h2{letter-spacing:normal}
+.dxr h2.dx-big,.dxr h2.dx-h,.dxr .dx-mos b,.dxr .dx-pbox .big strong{font-family:'GoreR','ChangaX',sans-serif!important;font-weight:400!important}
+.dxr .dx-ar h2.dx-big,.dxr .dx-ar h2.dx-h,.dxr .dx-ar .dx-mos b,.dxr .dx-ar .dx-pbox .big strong{font-family:'ChangaX',sans-serif!important;font-weight:800!important}
