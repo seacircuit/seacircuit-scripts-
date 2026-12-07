@@ -25,3 +25,11 @@ html:not([lang="en"]) .dxr .dx-en,html[lang="en"] .dxr .dx-ar{display:none!impor
 .dxr h2{letter-spacing:normal}
 .dxr h2.dx-big,.dxr h2.dx-h,.dxr .dx-mos b,.dxr .dx-pbox .big strong{font-family:'GoreR','ChangaX',sans-serif!important;font-weight:400!important}
 .dxr .dx-ar h2.dx-big,.dxr .dx-ar h2.dx-h,.dxr .dx-ar .dx-mos b,.dxr .dx-ar .dx-pbox .big strong{font-family:'ChangaX',sans-serif!important;font-weight:800!important}
+.dxr .dx-en,.dxr .dx-en *{font-family:'OxaX','ChangaX',sans-serif!important}
+.dxr .dx-ar,.dxr .dx-ar *{font-family:'ChangaX','OxaX',sans-serif!important}
+.dxr .dx-en h2.dx-big,.dxr .dx-en h2.dx-h,.dxr .dx-en .dx-mos b,.dxr .dx-en .dx-pbox .big strong,.dxr .dx-en .dx-proof b,.dxr .dx-en .dx-pbox .big b,.dxr .dx-ar .dx-proof b,.dxr .dx-ar .dx-pbox .big b,.dxr .dx .dx-proof b bdi,.dxr .dx .dx-pbox .big b bdi{font-family:'GoreR',sans-serif!important}
+.dxr .dx-proof b small{font-family:'OxaX','ChangaX',sans-serif!important}
+.dxr .dx-proof div{min-width:0}
+.dxr .dx-proof b{flex-wrap:wrap;row-gap:2px}
+@media(max-width:560px){.dxr .dx-proof b{font-size:clamp(22px,7.6vw,34px)}.dxr .dx-proof div:nth-child(even){padding-inline-start:14px}.dxr .dx-proof div:nth-child(odd){padding-inline-end:12px}}
+.dxr .dx-proof small{direction:ltr;unicode-bidi:isolate}
