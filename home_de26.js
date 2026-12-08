@@ -80,3 +80,8 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', scan);
   setInterval(scan, 1500);
 })();
+
+(function(){if(window.__dxJump)return;window.__dxJump=1;
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#dx-"]');if(!a)return;
+var t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();e.stopPropagation();
+t.scrollIntoView({behavior:'smooth',block:'start'});},true);})();

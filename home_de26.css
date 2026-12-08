@@ -33,3 +33,5 @@ html:not([lang="en"]) .dxr .dx-en,html[lang="en"] .dxr .dx-ar{display:none!impor
 .dxr .dx-proof b{flex-wrap:wrap;row-gap:2px}
 @media(max-width:560px){.dxr .dx-proof b{font-size:clamp(22px,7.6vw,34px)}.dxr .dx-proof div:nth-child(even){padding-inline-start:14px}.dxr .dx-proof div:nth-child(odd){padding-inline-end:12px}}
 .dxr .dx-proof small{direction:ltr;unicode-bidi:isolate}
+.dxr .dx-btn{white-space:nowrap;line-height:1!important}
+@media(max-width:560px){.dxr .dx-btn{flex:1 1 auto;font-size:14px;letter-spacing:.06em;padding:0 16px}.dxr .dx-ar .dx-btn{letter-spacing:0;font-size:15px}}
