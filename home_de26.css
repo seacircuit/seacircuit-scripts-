@@ -35,3 +35,8 @@ html:not([lang="en"]) .dxr .dx-en,html[lang="en"] .dxr .dx-ar{display:none!impor
 .dxr .dx-proof small{direction:ltr;unicode-bidi:isolate}
 .dxr .dx-btn{white-space:nowrap;line-height:1!important}
 @media(max-width:560px){.dxr .dx-btn{flex:1 1 auto;font-size:14px;letter-spacing:.06em;padding:0 16px}.dxr .dx-ar .dx-btn{letter-spacing:0;font-size:15px}}
+.dxr .dx-tabs{overflow-y:hidden!important;scrollbar-width:none;-ms-overflow-style:none}
+.dxr .dx-tabs::-webkit-scrollbar{display:none}
+.dxr .dx-pbox .big b{flex:0 0 auto!important;line-height:.85!important;display:block!important;width:auto!important;max-width:none!important;overflow:visible!important}
+.dxr .dx-pbox .big b bdi{display:inline-block;line-height:.85!important}
+.dxr .dx-pbox .big>span{flex:1 1 auto;min-width:0}
