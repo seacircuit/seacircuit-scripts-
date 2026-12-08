@@ -1,0 +1,258 @@
+/* ===================== SCX-DE26 — Dark Energy 2026 identity for product pages (9/12/2026) =====================
+   Generated override. Re-skins the SCX product-page system (colours, fonts, glows). Remove this block to roll back. */
+@font-face{font-family:'GoreR';src:url(https://seacircuit.github.io/seacircuit-scripts-/fonts/gore_rough-webfont.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'OxaX';src:url(https://seacircuit.github.io/seacircuit-scripts-/fonts/oxanium-500.woff2) format('woff2');font-weight:400 500;font-display:swap}
+@font-face{font-family:'OxaX';src:url(https://seacircuit.github.io/seacircuit-scripts-/fonts/oxanium-600.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'OxaX';src:url(https://seacircuit.github.io/seacircuit-scripts-/fonts/oxanium-700.woff2) format('woff2');font-weight:700 900;font-display:swap}
+@font-face{font-family:'ChangaX';src:url(https://seacircuit.github.io/seacircuit-scripts-/fonts/changa-arabic-400.woff2) format('woff2');font-weight:400 500;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'ChangaX';src:url(https://seacircuit.github.io/seacircuit-scripts-/fonts/changa-arabic-600.woff2) format('woff2');font-weight:600 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'ChangaX';src:url(https://seacircuit.github.io/seacircuit-scripts-/fonts/changa-arabic-800.woff2) format('woff2');font-weight:800 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+html .ec-size .ec-store .scx{--scx-bg:#15181A!important;--scx-panel:#1D2124!important;--scx-line:#2C3236!important;--scx-ink:#FFFFFF!important;--scx-mute:#B7D6DB!important;--scx-teal:#B7D6DB!important;--scx-org:#FFFFFF!important;font-family:'ChangaX','OxaX',sans-serif!important}
+html .ec-size .ec-store .scx{font-family:'ChangaX','OxaX',sans-serif}
+html .ec-size .ec-store .scx h2,html .ec-size .ec-store .scx h3{font-family:'ChangaX','OxaX',sans-serif}
+html .ec-size .ec-store .scx .en{font-family:'OxaX',sans-serif}
+html .ec-size .ec-store .scx .scx-model{font-family:'OxaX',sans-serif}
+html .ec-size .ec-store .scx .scx-board{background:radial-gradient(circle at 50% 55%,#2C3236 0,#1D2124 70%)}
+html .ec-size .ec-store .scx .scx-board img{box-shadow:0 26px 50px #000,0 0 0 1px #3A4247}
+html .ec-size .ec-store .scx .scx-flow{filter:none}
+html .ec-size .ec-store .scx .scx-meter{background:#0D0F10;border:1px solid #2C3236}
+html .ec-size .ec-store .scx .scx-dig{font-family:'OxaX',sans-serif;text-shadow:none}
+html .ec-size .ec-store .scx .scx-dig::before{color:rgba(255,255,255,0.08)}
+html .ec-size .ec-store .scx .scx-dig.t{text-shadow:none}
+html .ec-size .ec-store .scx .scx-dig.t::before{color:rgba(183,214,219,0.08)}
+html .ec-size .ec-store .scx .scx-unit{font-family:'OxaX',sans-serif}
+html .ec-size .ec-store .scx .scx-cells{border:2px solid #3A4247}
+html .ec-size .ec-store .scx .scx-cells::after{background:#3A4247}
+html .ec-size .ec-store .scx .scx-cells span{background:#1D2124}
+html .ec-size .ec-store .scx .scx-cells.b span.on{box-shadow:0 0 6px rgba(255,255,255,0.6)}
+html .ec-size .ec-store .scx .scx-val{font-family:'OxaX',sans-serif}
+html .ec-size .ec-store .scx .scx-pin{background:rgba(21,24,26,0.85);box-shadow:0 0 0 3px rgba(183,214,219,0.2)}
+html .ec-size .ec-store .scx .scx-ph::after{background:linear-gradient(0deg,rgba(21,24,26,0.92),transparent 55%)}
+html .ec-size .ec-store .scx .scx-blue{border:1px solid #3A4247;background-color:#15181A;background-image:linear-gradient(rgba(183,214,219,0.09) 1px,transparent 1px),linear-gradient(90deg,rgba(183,214,219,0.09) 1px,transparent 1px)}
+html .ec-size .ec-store .scx .scx-size{border:1px solid #3A4247}
+html .ec-size .ec-store .scx .scx-spec{border-bottom:1px dashed #3A4247}
+html .ec-size .ec-store .scx .scx-spec span{color:#B7D6DB}
+html .ec-size .ec-store .scx .scx-spec b{color:#FFFFFF}
+html .ec-size .ec-store .scx .scx-spec b.ar{font-family:'ChangaX','OxaX',sans-serif}
+html .ec-size .ec-store .scx .scx-spec b small{color:#B7D6DB}
+html .ec-size .ec-store .scx .scx-sc{background:linear-gradient(135deg,#1D2124,#15181A);border:1px solid #3A4247}
+html .ec-size .ec-store .scx .scx-sc h2{color:#FFFFFF}
+html .ec-size .ec-store .scx .scx-svc div{background:rgba(21,24,26,0.7);border:1px solid #3A4247}
+html .ec-size .ec-store .scx .scx-svc span{color:#B7D6DB}
+html .ec-size .ec-store .scx .scx-suf{font-family:'OxaX',sans-serif}
+html .ec-size .ec-store .scx .scx-ports:has(.p1:hover,html .p1:focus) .q1,html .ec-size .ec-store .scx .scx-ports:has(.p2:hover,html .p2:focus) .q2,html .ec-size .ec-store .scx .scx-ports:has(.p3:hover,html .p3:focus) .q3{box-shadow:0 0 0 3px rgba(183,214,219,0.25)}
+html .ec-size .ec-store .scx .scx-dims .ln{stroke:#B7D6DB}
+html .ec-size .ec-store .scx .scx-dims text{fill:#FFFFFF;font-family:'OxaX',sans-serif}
+html .ec-size .ec-store .scx .scx-dig{font-family:'OxaX','ChangaX',sans-serif!important}
+html .ec-size .ec-store .scx .scx-val,html .ec-size .ec-store .scx .scx-port b,html .ec-size .ec-store .scx .scx-spec b,html .ec-size .ec-store .scx .scx-pin,html .ec-size .ec-store .scx .scx-port .n,html .ec-size .ec-store .scx .scx-unit,html .ec-size .ec-store .scx .scx-dims text{font-family:'OxaX','ChangaX',sans-serif!important}
+html .ec-size .ec-store .scx .scx-spec b.ar{font-family:'ChangaX','OxaX',sans-serif!important}
+html .ec-size .ec-store .scx .scx-dig .scx-suf{font-family:'OxaX',sans-serif!important}
+html .ec-size .ec-store .scx .scx-model{font-family:'OxaX',sans-serif!important}
+html .ec-size .ec-store .scx .scx-sc p{color:#B7D6DB!important}
+html .ec-size .ec-store .scx .scx-chart text{font-family:'OxaX','ChangaX',sans-serif!important}
+html .ec-size .ec-store .scx.scx-ltr{font-family:'OxaX','ChangaX',sans-serif}
+html .ec-size .ec-store .scx.scx-ltr h2,html .ec-size .ec-store .scx.scx-ltr h3{font-family:'OxaX','ChangaX',sans-serif!important}
+html .ec-size .ec-store .scx.scx-ltr p,html .ec-size .ec-store .scx.scx-ltr span,html .ec-size .ec-store .scx.scx-ltr em,html .ec-size .ec-store .scx.scx-ltr small,html .ec-size .ec-store .scx.scx-ltr b,html .ec-size .ec-store .scx.scx-ltr summary,html .ec-size .ec-store .scx.scx-ltr .scx-dev,html .ec-size .ec-store .scx.scx-ltr .scx-scn{font-family:'ChangaX','OxaX',sans-serif}
+html .ec-size .ec-store .scx.scx-ltr .scx-dig,html .ec-size .ec-store .scx.scx-ltr .scx-val,html .ec-size .ec-store .scx.scx-ltr .scx-port b,html .ec-size .ec-store .scx.scx-ltr .scx-spec b,html .ec-size .ec-store .scx.scx-ltr .scx-pin,html .ec-size .ec-store .scx.scx-ltr .scx-port .n,html .ec-size .ec-store .scx.scx-ltr .scx-unit,html .ec-size .ec-store .scx.scx-ltr .scx-model,html .ec-size .ec-store .scx.scx-ltr .scx-chip{font-family:'OxaX','ChangaX',sans-serif!important}
+html .ec-size .ec-store .product-details:has(.scx) .details-gallery__picture-container,html .ec-size .ec-store .product-details:has(.scx) .details-gallery__main-image-wrapper{box-shadow:0 0 0 1px #3A4247,0 20px 40px rgba(0,0,0,.45)!important}
+html .ec-size .ec-store .product-details:has(.scx) .details-gallery__thumb-img{box-shadow:0 0 0 1px #3A4247!important}
+html .ec-size .ec-store .product-details:has(.scx) .details-gallery__thumb-img::after{box-shadow:inset 0 0 0 2px #FFFFFF!important}
+html .ec-size .ec-store .product-details:has(.scx) .product-details__subtitle,html .ec-size .ec-store .product-details:has(.scx) .product-details__subtitle .product-details-module__content{font-family:'ChangaX','OxaX',sans-serif!important}
+html html,html body,html .ins-tiles,html .ins-tiles--main,html .ins-tile--product-browser,html .ins-tile--footer{background-color:#15181A!important}
+html .ec-size .ec-store .scx .scx-vs h3{font-family:'OxaX','ChangaX',sans-serif!important}
+html .ec-size .ec-store .scx .scx-vs .row b{font-family:'OxaX','ChangaX',sans-serif!important}
+html .ec-size .ec-store .scx .scx-vs .row b.ar{font-family:'ChangaX','OxaX',sans-serif!important}
+html .ec-size .ec-store .scx .scx-fan{background:radial-gradient(120% 90% at 50% 100%,#2C3236 0,#1D2124 60%)}
+html .ec-size .ec-store .scx .scx-fan img{filter:none}
+html .ec-size .ec-store .scx .scx-fan figcaption i{box-shadow:0 0 0 2px #15181A,0 0 10px var(--c)}
+html .ec-size .ec-store .scx .scx-or-hero{background:#0D0F10}
+html .ec-size .ec-store .scx .scx-or-hero .bm{background:conic-gradient(from 196deg at 47% 24%,transparent 0deg,rgba(255,255,255,0.2) 14deg,rgba(255,255,255,0.06) 34deg,transparent 48deg)}
+html .ec-size .ec-store .scx .scx-or-hero .fl{background:radial-gradient(closest-side,rgba(255,255,255,0.55),rgba(183,214,219,0.18) 45%,transparent)}
+html .ec-size .ec-store .scx .scx-or-hero::after{background:linear-gradient(0deg,rgba(13,15,16,0.55),transparent 40%)}
+html .ec-size .ec-store .scx .scx-or-hero .tag{color:#FFFFFF;background:rgba(13,15,16,0.6);border:1px solid rgba(183,214,219,0.5)}
+html .ec-size .ec-store .scx .scx-lux{background:#0D0F10;border:1px solid #2C3236}
+html .ec-size .ec-store .scx .scx-lux .tr{stroke:#2C3236}
+html .ec-size .ec-store .scx .scx-lux .ar{filter:none}
+html .ec-size .ec-store .scx .scx-lux .tk{stroke:#3A4247}
+html .ec-size .ec-store .scx .scx-lux .v b{text-shadow:none}
+html .ec-size .ec-store .scx .scx-or-grp{background:radial-gradient(120% 140% at 100% 50%,#2C3236 0,#1D2124 70%)}
+html .ec-size .ec-store .scx .scx-or-bm .tk::before{background:#FFFFFF;box-shadow:0 0 10px #FFFFFF}
+html .ec-size .ec-store .scx .scx-or-bm i{background:linear-gradient(to left,rgba(255,255,255,0.95),rgba(255,255,255,0.05))}
+html .ec-size .ec-store .scx .scx-or-grp.r .scx-or-bm .tk::before{background:#FF3300;box-shadow:0 0 10px #FFFFFF}
+html .ec-size .ec-store .scx .scx-or-grp.r .scx-or-bm i{background:linear-gradient(to left,rgba(255,51,0,0.95),rgba(255,51,0,0.05))}
+html .ec-size .ec-store .scx .scx-or-grp.r .scx-or-bm em{color:#FFFFFF}
+html .ec-size .ec-store .scx .scx-or-step .k{box-shadow:0 0 0 5px rgba(255,255,255,0.08),inset 0 0 14px rgba(255,255,255,0.25)}
+html .ec-size .ec-store .scx .scx-or-step .k.u{box-shadow:0 0 0 5px rgba(183,214,219,0.08)}
+html .ec-size .ec-store .scx .scx-or-dots i{background:#1D2124;border:1px solid #3A4247}
+@keyframes scx-or-lv-de26{0%,24%{background:#FFFFFF;border-color:#FFFFFF;box-shadow:0 0 12px #FFFFFF}25%,100%{background:#1D2124;border-color:#3A4247;box-shadow:none}}
+html .ec-size .ec-store .scx .scx-or-sw i{border:1px solid #3A4247;background:#1D2124}
+@keyframes scx-or-w-de26{0%,49%{background:#FFFFFF;box-shadow:0 0 12px #FFFFFF}50%,100%{background:#1D2124;box-shadow:none}}
+@keyframes scx-or-r-de26{0%,49%{background:#1D2124;box-shadow:none}50%,100%{background:#FF3300;box-shadow:0 0 12px #FFFFFF}}
+html .ec-size .ec-store .scx .scx-or-wx{background:#0D0F10}
+html .ec-size .ec-store .scx .scx-or-wx .rn{background-image:repeating-linear-gradient(100deg,transparent 0 22px,rgba(255,255,255,0.16) 22px 23px,transparent 23px 47px)}
+html .ec-size .ec-store .scx .scx-or-wx::after{background:linear-gradient(0deg,rgba(13,15,16,0.92),rgba(13,15,16,0.2) 45%,transparent 70%)}
+html .ec-size .ec-store .scx .scx-or-wx .st div{background:rgba(21,24,26,0.72);border:1px solid rgba(183,214,219,0.35)}
+html .ec-size .ec-store .scx .scx-or-wx .st em{color:#B7D6DB}
+html .ec-size .ec-store .scx .scx-or-duo figure{background:radial-gradient(90% 70% at 50% 85%,color-mix(in srgb,var(--c) 30%,transparent),transparent 70%),#1D2124}
+html .ec-size .ec-store .scx .scx-or-duo img{filter:none}
+html .ec-size .ec-store .scx .scx-or-dim .im{border:1px solid #3A4247}
+html .ec-size .ec-store .scx.scx-ltr .scx-or-bm i{background:linear-gradient(to right,rgba(255,255,255,0.95),rgba(255,255,255,0.05))}
+html .ec-size .ec-store .scx.scx-ltr .scx-or-grp.r .scx-or-bm i{background:linear-gradient(to right,rgba(255,51,0,0.95),rgba(255,51,0,0.05))}
+html .ec-size .ec-store .scx.scx-ltr .scx-or-grp{background:radial-gradient(120% 140% at 0 50%,#2C3236 0,#1D2124 70%)}
+@media (max-width:700px){html .ec-size .ec-store .scx .scx-or-wx .st{background:#15181A}}
+html .ec-size .ec-store .scx .scx-ph-hero{background:#0D0F10}
+html .ec-size .ec-store .scx .scx-ph-hero::after{background:linear-gradient(0deg,rgba(13,15,16,0.9),transparent 42%)}
+html .ec-size .ec-store .scx .scx-ph-sl .fill{background:linear-gradient(90deg,#B7D6DB,#FFFFFF 70%,#fff);box-shadow:0 0 18px rgba(255,255,255,0.7)}
+html .ec-size .ec-store .scx .scx-ph-sl .lb{color:#B7D6DB}
+html .ec-size .ec-store .scx .scx-ph-sl .lb b{text-shadow:none}
+html .ec-size .ec-store .scx .scx-ph-lv>div{background:#15181A}
+html .ec-size .ec-store .scx .scx-ph-lv .ln{background:radial-gradient(circle at 50% 50%,#2C3236 0,#15181A 62%,#2C3236 64%,#15181A 100%);border:2px solid #3A4247}
+html .ec-size .ec-store .scx .scx-ph-lv .ln::after{background:radial-gradient(circle,#fff 0,#FFFFFF 35%,rgba(255,255,255,0) 72%);box-shadow:0 0 var(--g) calc(var(--g) / 3) #FFFFFF)}
+html .ec-size .ec-store .scx .scx-ph-note span{border:1px dashed #3A4247}
+html .ec-size .ec-store .scx .scx-ph-days i{background:#15181A}
+html .ec-size .ec-store .scx .scx-ph-days i::before{background:linear-gradient(180deg,#FFFFFF,#B7D6DB);box-shadow:0 0 10px rgba(255,255,255,0.5)}
+html .ec-size .ec-store .scx .scx-ph-days i::after{color:#1D2124}
+html .ec-size .ec-store .scx .scx-ph-dl b{text-shadow:none}
+html .ec-size .ec-store .scx .scx-ph-h2o{border:1px solid #3A4247}
+html .ec-size .ec-store .scx .scx-ph-h2o .w{background:linear-gradient(180deg,#1D2124 0,#15181A 100%)}
+html .ec-size .ec-store .scx .scx-ph-h2o .w::after{background:rgba(183,214,219,0.14)}
+html .ec-size .ec-store .scx .scx-ph-h2o .w b{color:#FFFFFF;text-shadow:none}
+html .ec-size .ec-store .scx .scx-ph-h2o .w span{color:#FFFFFF}
+html .ec-size .ec-store .scx .scx-ph-dim .im{border:1px solid #3A4247}
+html .ec-size .ec-store .scx .scx-se-hero{background:#0D0F10}
+html .ec-size .ec-store .scx .scx-se-hero::after{background:linear-gradient(90deg,rgba(13,15,16,0.75),transparent 30%)}
+html .ec-size .ec-store .scx .scx-se-rule .ax::before{background:linear-gradient(0deg,#B7D6DB,#FF3300)}
+html .ec-size .ec-store .scx .scx-se-rule small{color:#B7D6DB}
+html .ec-size .ec-store .scx .scx-se-tall{border:1px solid #3A4247;background-color:#15181A;background-image:linear-gradient(rgba(183,214,219,0.08) 1px,transparent 1px)}
+html .ec-size .ec-store .scx .scx-se-pole .rod::before{background:#FF3300;box-shadow:0 0 24px 8px rgba(255,255,255,0.55),0 0 0 2px #FFFFFF inset}
+html .ec-size .ec-store .scx .scx-se-pole.off .rod::before{box-shadow:0 0 0 2px #FFFFFF inset}
+html .ec-size .ec-store .scx .scx-se-pole .cap b{color:#FFFFFF}
+html .ec-size .ec-store .scx .scx-se-pole .cap span{color:#B7D6DB}
+html .ec-size .ec-store .scx .scx-se-md{background:#15181A}
+html .ec-size .ec-store .scx .scx-se-md .lv div{background:#1D2124}
+html .ec-size .ec-store .scx .scx-se-rc{background:#0D0F10}
+html .ec-size .ec-store .scx .scx-se-rc .sg i{border:2px solid rgba(183,214,219,0.9)}
+html .ec-size .ec-store .scx .scx-se-rc .cp{background:rgba(21,24,26,0.78);border:1px solid rgba(183,214,219,0.4)}
+html .ec-size .ec-store .scx .scx-se-rc .cp span{color:#B7D6DB}
+html .ec-size .ec-store .scx .scx-se-dim .im{border:1px solid #3A4247}
+html .ec-size .ec-store .scx.scx-ltr .scx-se-hero::after{background:linear-gradient(270deg,rgba(13,15,16,0.75),transparent 30%)}
+html .ec-size .ec-store .scx .scx-cb-hero{background:#0D0F10}
+html .ec-size .ec-store .scx .scx-cb-hero::after{background:linear-gradient(0deg,rgba(13,15,16,0.9),transparent 40%)}
+html .ec-size .ec-store .scx .scx-cb-bar div{background:rgba(21,24,26,0.72)}
+html .ec-size .ec-store .scx .scx-cb-bar span{color:#FFFFFF}
+html .ec-size .ec-store .scx .scx-cb-map .im .scx-pin{box-shadow:0 0 0 3px rgba(255,255,255,0.18)}
+html .ec-size .ec-store .scx .scx-cb-tl .ic{background:#15181A;border:1px solid #3A4247}
+html .ec-size .ec-store .scx .scx-cb-map:has(.p1:hover,html .p1:focus) .q1,html .ec-size .ec-store .scx .scx-cb-map:has(.p2:hover,html .p2:focus) .q2,html .ec-size .ec-store .scx .scx-cb-map:has(.p3:hover,html .p3:focus) .q3,html .ec-size .ec-store .scx .scx-cb-map:has(.p4:hover,html .p4:focus) .q4,html .ec-size .ec-store .scx .scx-cb-map:has(.p5:hover,html .p5:focus) .q5{box-shadow:0 0 0 3px rgba(255,255,255,0.2)}
+html .ec-size .ec-store .scx .scx-cb-use figcaption{background:rgba(21,24,26,0.78);border:1px solid rgba(255,255,255,0.5)}
+html .ec-size .ec-store .scx .scx-cb-dim .im{border:1px solid #3A4247}
+html .ec-size .ec-store .scx .scx-cb-note{border:1px dashed rgba(255,255,255,0.5);background:rgba(255,51,0,0.06)}
+@media (max-width:700px){html .ec-size .ec-store .scx .scx-cb-bar{background:#15181A}}
+html .ec-size .ec-store .scx .scx-pl-arc{background:#0D0F10;border:1px solid #2C3236}
+html .ec-size .ec-store .scx .scx-pl-arc .el{fill:#2C3236}
+html .ec-size .ec-store .scx .scx-pl-arc .tp{fill:#FF3300}
+html .ec-size .ec-store .scx .scx-pl-arc .zz{filter:none}
+html .ec-size .ec-store .scx .scx-pl-hero{background:#0D0F10}
+html .ec-size .ec-store .scx .scx-pl-hero::after{background:radial-gradient(70% 60% at 60% 40%,transparent,rgba(13,15,16,0.55))}
+html .ec-size .ec-store .scx .scx-pl-end{background:#15181A}
+html .ec-size .ec-store .scx .scx-pl-pro div{background:radial-gradient(120% 100% at 50% 0,#2a2340 0,#1D2124 65%)}
+html .ec-size .ec-store .scx .scx-pl-pro svg{filter:none}
+html .ec-size .ec-store .scx .scx-pl-cl b i{box-shadow:0 0 0 2px #15181A}
+html .ec-size .ec-store .scx .scx-pl-note{border:1px dashed rgba(255,255,255,0.5);background:rgba(255,51,0,0.06)}
+html .ec-size .ec-store .scx .scx-pc-line{background:#0D0F10;border:1px solid #2C3236}
+html .ec-size .ec-store .scx .scx-pc-line .hd{fill:#2C3236}
+html .ec-size .ec-store .scx .scx-pc-line .pu{stroke:#FFFFFF;filter:none}
+html .ec-size .ec-store .scx .scx-pc-line .v b{text-shadow:none}
+html .ec-size .ec-store .scx .scx-pc-hero{background:#0D0F10}
+html .ec-size .ec-store .scx .scx-pc-hero::after{background:radial-gradient(75% 65% at 50% 45%,transparent,rgba(13,15,16,0.5))}
+html .ec-size .ec-store .scx .scx-pc-armor .gauge{background:#0D0F10;border:1px solid #2C3236}
+html .ec-size .ec-store .scx .scx-pc-armor .sg{filter:none}
+html .ec-size .ec-store .scx .scx-pc-armor .gauge b{text-shadow:none}
+html .ec-size .ec-store .scx .scx-pc-one .pn{box-shadow:0 0 0 3px rgba(255,255,255,0.18)}
+html .ec-size .ec-store .scx .scx-pc-one .cap span{color:#15181A}
+html .ec-size .ec-store .scx .scx-pc-one .tl{background:radial-gradient(120% 100% at 50% 0,#2C3236 0,#1D2124 70%)}
+html .ec-size .ec-store .scx .scx-pc-one .tl svg{stroke:#FFFFFF}
+html .ec-size .ec-store .scx .scx-pc-st div{background:#15181A}
+html .ec-size .ec-store .scx .scx-pc-st svg{filter:none}
+html .ec-size .ec-store .scx .scx-pc-cut .dw{border:1px solid #2C3236;background:radial-gradient(90% 80% at 50% 50%,#1D2124 0,#0D0F10 75%)}
+html .ec-size .ec-store .scx .scx-pc-cut .wr{stroke:#FFFFFF}
+html .ec-size .ec-store .scx .scx-pc-cut .st{fill:#FF3300}
+html .ec-size .ec-store .scx .scx-pc-cut .ly{stroke:#15181A}
+html .ec-size .ec-store .scx .scx-pc-cut .rim{stroke:#15181A}
+html .ec-size .ec-store .scx .scx-pc-cut .ly.L5{fill:#3A4247}
+html .ec-size .ec-store .scx .scx-pc-cut .ly.L6{fill:#2C3236}
+html .ec-size .ec-store .scx .scx-pc-cut .ly.L7{fill:#FF3300}
+html .ec-size .ec-store .scx .scx-pc-cut .cp .ld{stroke:#FFFFFF}
+html .ec-size .ec-store .scx .scx-pc-cut .cp circle{fill:#0D0F10}
+html .ec-size .ec-store .scx .scx-pc-cut:has(.c3:hover,html .c3:focus) .L3,html .ec-size .ec-store .scx .scx-pc-cut:has(.c4:hover,html .c4:focus) .L4,html .ec-size .ec-store .scx .scx-pc-cut:has(.c5:hover,html .c5:focus) .L5,html .ec-size .ec-store .scx .scx-pc-cut:has(.c6:hover,html .c6:focus) .L6,html .ec-size .ec-store .scx .scx-pc-cut:has(.c7:hover,html .c7:focus) .L7{filter:none}
+html .ec-size .ec-store .scx .scx-pc-len{background:#0D0F10;border:1px solid #2C3236}
+html .ec-size .ec-store .scx .scx-pc-len .bar{background:#15181A}
+html .ec-size .ec-store .scx .scx-pc-len .br i{background:repeating-linear-gradient(135deg,#FF3300 0 6px,#FF3300 6px 9px,#FF3300 9px 14px);box-shadow:0 0 12px rgba(255,255,255,0.55)}
+html .ec-size .ec-store .scx .scx-pc-len .cb i{background:#FFFFFF;box-shadow:0 0 10px rgba(255,255,255,0.5)}
+html .ec-size .ec-store .scx .scx-pc-cord .st{background:radial-gradient(120% 100% at 50% 0,#3a1d0e 0,#1D2124 65%)}
+html .ec-size .ec-store .scx .scx-pc-cord .st b{text-shadow:none}
+html .ec-size .ec-store .scx .scx-pc-cl b i{box-shadow:0 0 0 2px #15181A}
+html .ec-size .ec-store .scx .scx-sp-sun{background:#0D0F10;border:1px solid #2C3236}
+html .ec-size .ec-store .scx .scx-sp-sun .cr{filter:none}
+html .ec-size .ec-store .scx .scx-sp-sun .bx{fill:#1D2124}
+html .ec-size .ec-store .scx .scx-sp-sun .ld{fill:#2C3236}
+@keyframes scx-sp-led-de26{0%,10%{fill:#2C3236;filter:none}22%,80%{fill:#B7D6DB;filter:none}95%,100%{fill:#2C3236;filter:none}}
+html .ec-size .ec-store .scx .scx-sp-hero{background:#0D0F10}
+html .ec-size .ec-store .scx .scx-sp-hero::after{background:radial-gradient(75% 65% at 50% 40%,transparent,rgba(13,15,16,0.45))}
+html .ec-size .ec-store .scx .scx-sp-meter .r{background:#15181A}
+html .ec-size .ec-store .scx .scx-sp-meter .dots{background:#0D0F10}
+html .ec-size .ec-store .scx .scx-sp-meter .dots i{background:#2C3236}
+html .ec-size .ec-store .scx .scx-sp-meter .dots i.on{background:#B7D6DB;box-shadow:0 0 6px #B7D6DB}
+html .ec-size .ec-store .scx .scx-sp-meter .n4{border-color:rgba(183,214,219,0.45);background:linear-gradient(90deg,rgba(183,214,219,0.08),transparent)}
+html .ec-size .ec-store .scx .scx-sp-bp{background:#FFFFFF;color:#15181A}
+html .ec-size .ec-store .scx .scx-sp-bp .w b{background:#FFFFFF;color:#15181A}
+html .ec-size .ec-store .scx .scx-sp-bp .h b{background:#FFFFFF;color:#15181A}
+html .ec-size .ec-store .scx .scx-sp-bp figcaption{color:#15181A}
+html .ec-size .ec-store .scx .scx-sp-bp .bx div{border:1.5px solid #15181A;background:#FFFFFF}
+html .ec-size .ec-store .scx .scx-sp-bp .bx b{color:#15181A}
+html .ec-size .ec-store .scx:not(.scx-ltr) .scx-sp-bp figcaption{font-family:'ChangaX','OxaX',sans-serif!important}
+html .ec-size .ec-store .scx .scx-sp-bp b,html .ec-size .ec-store .scx .scx-sp-bp figcaption{color:#15181A!important}
+html .ec-size .ec-store .scx .scx-sp-port .pc{background:#15181A}
+html .ec-size .ec-store .scx .scx-sp-port .tg.a{background:#5A6368}
+html .ec-size .ec-store .scx .scx-sp-port .pv div:first-child b{text-shadow:none}
+html .ec-size .ec-store .scx .scx-sp-port .pv div+div b{text-shadow:none}
+html .ec-size .ec-store .scx .scx-sp-tough div{background:radial-gradient(120% 100% at 50% 0,#2C3236 0,#15181A 70%)}
+html .ec-size .ec-store .scx .scx-sp-tough svg{filter:none}
+html .ec-size .ec-store .scx .scx-sp-tech .c{background:#15181A}
+html .ec-size .ec-store .scx .scx-sp-tech .dw{background:radial-gradient(90% 80% at 50% 55%,#2C3236 0,#0D0F10 75%)}
+html .ec-size .ec-store .scx .scx-sp-tech .fr{fill:#FF3300;stroke:#B7D6DB}
+html .ec-size .ec-store .scx .scx-sp-tech .cells{stroke:#15181A}
+html .ec-size .ec-store .scx .scx-sp-tech .sl{fill:#15181A}
+html .ec-size .ec-store .scx .scx-sp-tech .rv{fill:#2C3236;stroke:#15181A}
+html .ec-size .ec-store .scx .scx-sp-tech .ed{stroke:#FFFFFF;filter:none}
+html .ec-size .ec-store .scx .scx-sp-tech .rg ellipse{filter:none}
+html .ec-size .ec-store .scx .scx-sp-tech .ar path,html .ec-size .ec-store .scx .scx-sp-tech .ar2 path{filter:none}
+html .ec-size .ec-store .scx .scx-sp-cl b i{box-shadow:0 0 0 2px #15181A}
+@media (prefers-reduced-motion:reduce){html .ec-size .ec-store .scx .scx-sp-sun .ld{fill:#B7D6DB}}
+html .ec-size .ec-store .scx .scx-or-dots i{animation-name:scx-or-lv-de26!important}
+html .ec-size .ec-store .scx .scx-or-sw i.w{animation-name:scx-or-w-de26!important}
+html .ec-size .ec-store .scx .scx-or-sw i.r{animation-name:scx-or-r-de26!important}
+html .ec-size .ec-store .scx .scx-sp-sun .ld{animation-name:scx-sp-led-de26!important}
+
+/* ---- shape language: match the DE homepage (sharp corners, no circuit decoration) ---- */
+html .ec-size .ec-store .scx,html .ec-size .ec-store .scx *{border-radius:2px!important}
+html .ec-size .ec-store .scx .scx-pin{border-radius:50%!important;box-shadow:none!important}
+html .ec-size .ec-store .scx .scx-spine,html .ec-size .ec-store .scx .scx-node{display:none!important}
+html .ec-size .ec-store .scx .scx-sec,html .ec-size .ec-store .scx.scx-ltr .scx-sec{padding-left:0!important;padding-right:0!important}
+html .ec-size .ec-store .scx .scx-board{background:#0D0F10!important;border:0!important}
+html .ec-size .ec-store .scx .scx-board svg{display:none!important}
+html .ec-size .ec-store .scx .scx-board img{top:0!important;left:0!important;width:100%!important;height:100%!important;object-fit:cover;box-shadow:none!important}
+html .ec-size .ec-store .scx .scx-chip{border-color:rgba(183,214,219,.6)!important;color:#FFFFFF!important;letter-spacing:.08em}
+html .ec-size .ec-store .scx:not(.scx-ltr) .scx-chip{letter-spacing:0}
+html .ec-size .ec-store .scx .scx-meter{box-shadow:none!important}
+html .ec-size .ec-store .scx .en,html .ec-size .ec-store .scx.scx-ltr{font-family:'OxaX','ChangaX',sans-serif!important}
+html .ec-size .ec-store .scx h2,html .ec-size .ec-store .scx h3{font-family:'ChangaX','OxaX',sans-serif!important;font-weight:800!important;color:#FFFFFF!important}
+html .ec-size .ec-store .scx.scx-ltr h2{font-family:'GoreR','OxaX',sans-serif!important;font-weight:400!important;text-transform:uppercase;letter-spacing:.01em;line-height:1.02!important}
+html .ec-size .ec-store .scx.scx-ltr h3{font-family:'OxaX',sans-serif!important;font-weight:700!important}
+html .ec-size .ec-store .scx .scx-dig,html .ec-size .ec-store .scx .scx-val,html .ec-size .ec-store .scx .scx-unit,html .ec-size .ec-store .scx .scx-model,html .ec-size .ec-store .scx .scx-pin,html .ec-size .ec-store .scx .scx-port b,html .ec-size .ec-store .scx .scx-port .n,html .ec-size .ec-store .scx .scx-spec b,html .ec-size .ec-store .scx .scx-dims text,html .ec-size .ec-store .scx .scx-chart text,html .ec-size .ec-store .scx .scx-dig .scx-suf{font-family:'OxaX','ChangaX',sans-serif!important}
+html .ec-size .ec-store .scx .scx-spec b.ar{font-family:'ChangaX',sans-serif!important}
+html .ec-size .ec-store .scx p{color:#B7D6DB!important}
+html .ec-size .ec-store .scx .scx-node.o{border-color:#FF3300!important;box-shadow:0 0 0 4px #15181A!important}
+html .ec-size .ec-store .scx .scx-node{box-shadow:0 0 0 4px #15181A!important}
+html .ec-size .ec-store .scx .scx-spine i{background:linear-gradient(#B7D6DB,#FFFFFF)!important}
+
+/* ===================== end SCX-DE26 ===================== */
