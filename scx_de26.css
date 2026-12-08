@@ -255,4 +255,26 @@ html .ec-size .ec-store .scx .scx-node.o{border-color:#FF3300!important;box-shad
 html .ec-size .ec-store .scx .scx-node{box-shadow:0 0 0 4px #15181A!important}
 html .ec-size .ec-store .scx .scx-spine i{background:linear-gradient(#B7D6DB,#FFFFFF)!important}
 
+/* ---- SCX-DE26 · product page frame (buy box, title, price, buttons) — only on designed DE product pages ---- */
+html body .ec-size .ec-store.ec-store__product-page:has(.scx){--font-heading:'ChangaX','OxaX',sans-serif;--font-body:'ChangaX','OxaX',sans-serif;--accent-cyan:#B7D6DB;--accent-orange:#B7D6DB;--text-on-dark:#FFFFFF;--text-on-dark-muted:#B7D6DB}
+html body .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__sidebar h1.product-details__product-title{font-family:'GoreR','OxaX',sans-serif!important;font-weight:400!important;text-transform:uppercase!important;letter-spacing:.01em!important;line-height:1.05!important;color:#FFFFFF!important}
+html[lang="ar"] body .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__sidebar h1.product-details__product-title{font-family:'ChangaX','OxaX',sans-serif!important;font-weight:800!important;text-transform:none!important;letter-spacing:0!important;line-height:1.35!important}
+html body .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__sidebar .product-details__product-price,html body .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__sidebar .details-product-price__value,html body .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__sidebar .ec-price-item{font-family:'OxaX',sans-serif!important;font-weight:700!important;color:#FFFFFF!important;letter-spacing:.01em}
+html body .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__sidebar .product-details__product-price::after{color:#B7D6DB!important;font-family:'ChangaX','OxaX',sans-serif!important;font-weight:600!important;letter-spacing:0!important}
+html body .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__subtitle{text-shadow:none!important;color:#B7D6DB!important}
+html body .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__subtitle::before{background:#B7D6DB!important;box-shadow:none!important;animation:none!important;border-radius:0!important;width:6px!important;height:6px!important}
+html body .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__product-loyalty,html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-product-purchase__buy-and-save{background:#1D2124!important;border:1px solid #2C3236!important;border-radius:2px!important}
+html[lang] body .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__product-loyalty{border-inline-start:3px solid #B7D6DB!important}
+html body .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details-module__title,html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-product-purchase__qty-label{color:#FFFFFF!important;letter-spacing:.06em}
+html[lang="ar"] body .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details-module__title{letter-spacing:0}
+html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-product-purchase__add-to-bag .form-control__button{background:#B7D6DB!important;border:1px solid #B7D6DB!important;border-radius:0!important;color:#15181A!important}
+html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-product-purchase__add-to-bag .form-control__button *{color:#15181A!important;font-family:'OxaX','ChangaX',sans-serif!important;font-weight:700!important;letter-spacing:.08em;text-transform:uppercase}
+html[lang="ar"] body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-product-purchase__add-to-bag .form-control__button *{font-family:'ChangaX','OxaX',sans-serif!important;letter-spacing:0;text-transform:none}
+html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-product-purchase__add-to-bag .form-control__button:hover{background:#FFFFFF!important;border-color:#FFFFFF!important}
+html body .ec-size .ec-store.ec-store__product-page:has(.scx) input#qty-field,html body .ec-size .ec-store.ec-store__product-page:has(.scx) input[name="ec-qty"]{background:#15181A!important;border:1px solid #2C3236!important;border-radius:0!important}
+html body .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__product-description-title,html body .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__description .product-details-module__title{font-family:'OxaX','ChangaX',sans-serif!important;color:#B7D6DB!important;letter-spacing:.14em}
+html body #ecwid-products .ec-store.ec-store__product-page:has(.scx) .details-product-purchase__add-to-bag .form-control__button .form-control__button-text,html body #ecwid-products .ec-store.ec-store__product-page:has(.scx) .details-product-purchase__add-to-bag .form-control__button .form-control__button-svg{color:#15181A!important;filter:none!important}
+html body .ec-size .ec-store.ec-store__product-page:has(.scx) .options-swatches-item__color--selected{border-color:#FFFFFF!important}
+html body #ecwid-products .ec-store.ec-store__product-page:has(.scx) .details-product-purchase__add-to-bag .form-control__button *{-webkit-text-fill-color:#15181A!important}
+
 /* ===================== end SCX-DE26 ===================== */
