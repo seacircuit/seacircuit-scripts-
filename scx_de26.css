@@ -278,5 +278,8 @@ html body #ecwid-products .ec-store.ec-store__product-page:has(.scx) .details-pr
 html body .ec-size .ec-store.ec-store__product-page:has(.scx) .options-swatches-item__color--selected{border-color:#FFFFFF!important}
 html body #ecwid-products .ec-store.ec-store__product-page:has(.scx) .details-product-purchase__add-to-bag .form-control__button *{-webkit-text-fill-color:#15181A!important}
 html body .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details,html body .ec-size .ec-store.ec-store__product-page:has(.scx) .ec-store__content-wrapper{background-color:#15181A!important}
+html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-gallery__main-image-wrapper,html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-gallery__thumb-img-wrapper-inner,html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-gallery__thumb-img,html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-gallery__images-zoom,html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-gallery__picture{border-radius:2px!important}
+html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-gallery__main-image-wrapper,html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-gallery__thumb-img{box-shadow:0 0 0 1px #2C3236!important}
+html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-gallery__thumb-shadow{display:none!important}
 
 /* ===================== end SCX-DE26 ===================== */
