@@ -305,5 +305,9 @@ html body .ec-size .ec-store .scx .scx-vid>summary em{display:none!important}
 html body .ec-size .ec-store .scx .scx-chips{display:flex;flex-wrap:wrap;gap:8px}
 html body .ec-size .ec-store .scx .scx-chip{flex:1 1 auto;text-align:center;justify-content:center;white-space:nowrap}
 html body.ecwid-lang-ar .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__product-description-title,html body.ecwid-lang-ar .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__description .product-details-module__title{text-align:right!important;direction:rtl;font-family:'ChangaX','OxaX',sans-serif!important;text-transform:none!important}
+/* ---- 10/12 v4: Arabic store reads right-to-left on every page (Ecwid renders the store LTR) ---- */
+html body.ecwid-lang-ar .ec-size .ec-store{direction:rtl!important;text-align:right}
+html body.ecwid-lang-ar .ec-size .ec-store .scx.scx-ltr{direction:ltr!important;text-align:left}
+html body.ecwid-lang-ar .ec-size .ec-store.ec-store__product-page .product-details__sidebar,html body.ecwid-lang-ar .ec-size .ec-store.ec-store__product-page .product-details__product-description-title,html body.ecwid-lang-ar .ec-size .ec-store.ec-store__product-page .product-details__description .product-details-module__title{direction:rtl!important;text-align:right!important}
 
 /* ===================== end SCX-DE26 ===================== */
