@@ -281,23 +281,29 @@ html body .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details,h
 html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-gallery__main-image-wrapper,html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-gallery__thumb-img-wrapper-inner,html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-gallery__thumb-img,html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-gallery__images-zoom,html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-gallery__picture{border-radius:2px!important}
 html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-gallery__main-image-wrapper,html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-gallery__thumb-img{box-shadow:0 0 0 1px #2C3236!important}
 html body .ec-size .ec-store.ec-store__product-page:has(.scx) .details-gallery__thumb-shadow{display:none!important}
-/* ---- SCX video button + lightbox (10/12) ---- */
-html body .ec-size .ec-store .scx .scx-vid{margin:14px 0 0;display:block}
-html body .ec-size .ec-store .scx .scx-vid>summary{list-style:none;display:inline-flex;align-items:center;gap:10px;cursor:pointer;padding:9px 16px 9px 12px;border:1px solid #2C3236;border-radius:2px;background:#15181A;color:#FFFFFF;font-family:'OxaX','ChangaX',sans-serif!important;font-weight:700;font-size:13px;letter-spacing:.04em;text-transform:uppercase;line-height:1;transition:border-color .2s}
+/* ---- SCX video button + inline player (10/12 v2) ---- */
+html body .ec-size .ec-store .scx details.scx-vid{display:block;margin:14px 0 0;border:0!important;padding:0}
+html body .ec-size .ec-store .scx .scx-vid>summary{list-style:none;display:inline-flex!important;align-items:center;gap:8px;cursor:pointer;min-height:0!important;width:auto!important;padding:7px 12px 7px 8px!important;margin:0!important;border:1px solid #2C3236;border-radius:2px;background:#15181A;color:#FFFFFF!important;font-family:'OxaX','ChangaX',sans-serif!important;font-weight:700!important;font-size:12px!important;letter-spacing:.04em;text-transform:uppercase;line-height:1!important;white-space:nowrap!important;max-width:100%;transition:border-color .2s}
 html body .ec-size .ec-store .scx .scx-vid>summary::-webkit-details-marker{display:none}
+html body .ec-size .ec-store .scx .scx-vid>summary::before,html body .ec-size .ec-store .scx .scx-vid>summary::after{display:none!important;content:none!important}
 html body .ec-size .ec-store .scx .scx-vid>summary:hover{border-color:#FF3300}
-html body .ec-size .ec-store .scx .scx-vid>summary i{width:24px;height:24px;border-radius:50%;background:#FF3300;display:inline-block;position:relative;flex:none}
-html body .ec-size .ec-store .scx .scx-vid>summary i::after{content:"";position:absolute;top:7px;left:9px;border-style:solid;border-width:5px 0 5px 8px;border-color:transparent transparent transparent #FFFFFF}
-html body .ec-size .ec-store .scx .scx-vid>summary em{font-style:normal;color:#B7D6DB;font-weight:400}
-html body .ec-size .ec-store .scx .scx-vid .cl{display:none}
-html body .ec-size .ec-store .scx .scx-vid[open]>summary{position:fixed;top:18px;inset-inline-end:18px;z-index:2147483647;padding:10px 14px}
+html body .ec-size .ec-store .scx .scx-vid>summary i{width:20px;height:20px;border-radius:50%;background:#FF3300;display:inline-block;position:relative;flex:none}
+html body .ec-size .ec-store .scx .scx-vid>summary i::after{content:"";position:absolute;top:6px;left:8px;border-style:solid;border-width:4px 0 4px 6px;border-color:transparent transparent transparent #FFFFFF}
+html body .ec-size .ec-store .scx .scx-vid>summary em{font-style:normal;color:#B7D6DB;font-weight:400;font-size:12px!important}
+html body .ec-size .ec-store .scx .scx-vid .op{display:inline-flex;align-items:center;gap:8px}
+html body .ec-size .ec-store .scx .scx-vid .cl{display:none;font-size:12px!important}
 html body .ec-size .ec-store .scx .scx-vid[open]>summary .op{display:none}
 html body .ec-size .ec-store .scx .scx-vid[open]>summary .cl{display:inline}
-html body .ec-size .ec-store .scx .scx-vid .op{display:inline-flex;align-items:center;gap:10px}
-html body .ec-size .ec-store .scx .scx-vid-box{position:fixed;inset:0;z-index:2147483646;background:rgba(13,15,16,.94);display:flex;align-items:center;justify-content:center;padding:64px 16px 24px}
-html body .ec-size .ec-store .scx .scx-vid-box video{width:min(100%,1100px);max-height:100%;aspect-ratio:16/9;background:#000;border:1px solid #2C3236;border-radius:2px}
-html body .ec-size .ec-store .scx details.scx-vid{border-top:0;padding:0}
-html body .ec-size .ec-store .scx .scx-vid>summary::before,html body .ec-size .ec-store .scx .scx-vid>summary::after{display:none!important;content:none!important}
-html body .ec-size .ec-store .scx .scx-vid>summary{min-height:0}
+html body .ec-size .ec-store .scx .scx-vid-box{margin:12px 0 0}
+html body .ec-size .ec-store .scx .scx-vid-box video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border:1px solid #2C3236;border-radius:2px}
+
+/* ---- Arabic: no letter-spacing on Arabic labels (breaks letter joining) 10/12 ---- */
+html body.ecwid-lang-ar .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__product-description-title,html body.ecwid-lang-ar .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__description .product-details-module__title,html body.ecwid-lang-ar .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details-module__title,html body.ecwid-lang-ar .ec-size .ec-store.ec-store__product-page:has(.scx) .details-product-purchase__qty-label,html body.ecwid-lang-ar .ec-size .ec-store.ec-store__product-page:has(.scx) .details-product-purchase__add-to-bag .form-control__button *,html body .ec-size .ec-store.ec-store__product-page:has(.scx) [dir="rtl"] .product-details__product-description-title,html body .ec-size .ec-store .scx:not(.scx-ltr) .scx-vid>summary,html body .ec-size .ec-store .scx:not(.scx-ltr) .scx-chip{letter-spacing:0!important}
+
+/* ---- 10/12 v3: hide video duration, even chip rows, Arabic description title ---- */
+html body .ec-size .ec-store .scx .scx-vid>summary em{display:none!important}
+html body .ec-size .ec-store .scx .scx-chips{display:flex;flex-wrap:wrap;gap:8px}
+html body .ec-size .ec-store .scx .scx-chip{flex:1 1 auto;text-align:center;justify-content:center;white-space:nowrap}
+html body.ecwid-lang-ar .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__product-description-title,html body.ecwid-lang-ar .ec-size .ec-store.ec-store__product-page:has(.scx) .product-details__description .product-details-module__title{text-align:right!important;direction:rtl;font-family:'ChangaX','OxaX',sans-serif!important;text-transform:none!important}
 
 /* ===================== end SCX-DE26 ===================== */
