@@ -314,3 +314,7 @@
 })();
 /* ===== End free delivery bar ===== */
 
+// SCX video lightbox: play when opened, pause when closed (add at the end of footer.js)
+document.addEventListener('toggle',function(e){var d=e.target;if(!d.classList||!d.classList.contains('scx-vid'))return;var v=d.querySelector('video');if(!v)return;if(d.open){var p=v.play();if(p&&p.catch)p.catch(function(){});}else{v.pause();}},true);
+
+
