@@ -1,0 +1,97 @@
+/* =========================================================
+   scx_checkout.css — السلة والدفع وصفحة الشكر (seacircuitkw.store)
+   v1 — 12/12/2026 — مسار المنصات
+   يُحمّل بسطر @import في أعلى صندوق CSS الموقع.
+   كل القواعد محصورة في صفحات السلة والدفع فقط.
+   ========================================================= */
+
+/* ---------- 1) الهوامش الخارجية على الجوال: 30px -> 12px ---------- */
+@media (max-width: 600px) {
+  html body:has(.ec-store__cart-page) .ins-tile--product-browser,
+  html body:has(.ec-store__checkout-page) .ins-tile--product-browser {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+}
+
+/* ---------- 2) مسافة داخلية للبطاقات البيضاء (كانت 0 فالتصق النص بالحواف) ---------- */
+html body .ec-size .ec-store.ec-store__cart-page .ec-cart__sidebar-inner,
+html body .ec-size .ec-store.ec-store__cart-page .ec-cart__body-inner,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-cart__sidebar-inner,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-cart__body-inner {
+  padding: 18px 16px !important;
+  box-sizing: border-box !important;
+}
+html body .ec-size .ec-store.ec-store__cart-page .ec-cart-summary,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-cart-summary {
+  box-sizing: border-box !important;
+}
+html body .ec-size .ec-store.ec-store__cart-page .ec-cart-summary td,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-cart-summary td {
+  padding-left: 16px !important;
+  padding-right: 16px !important;
+}
+
+/* خطوات الدفع: 35px كثيرة على الجوال */
+@media (max-width: 600px) {
+  html body .ec-size .ec-store .ec-cart-step__wrap {
+    padding: 18px 14px !important;
+  }
+}
+
+/* ---------- 3) عمودان فقط على الشاشات العريضة (بين 540 و768 كانا ضيقين جداً) ---------- */
+html body .ec-size.ec-size--s:not(.ec-size--l) .ec-store.ec-store__cart-page .ec-cart,
+html body .ec-size.ec-size--s:not(.ec-size--l) .ec-store.ec-store__checkout-page .ec-cart {
+  display: block !important;
+}
+html body .ec-size.ec-size--s:not(.ec-size--l) .ec-store.ec-store__cart-page .ec-cart__sidebar,
+html body .ec-size.ec-size--s:not(.ec-size--l) .ec-store.ec-store__cart-page .ec-cart__body,
+html body .ec-size.ec-size--s:not(.ec-size--l) .ec-store.ec-store__checkout-page .ec-cart__sidebar,
+html body .ec-size.ec-size--s:not(.ec-size--l) .ec-store.ec-store__checkout-page .ec-cart__body {
+  width: 100% !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  margin-bottom: 16px !important;
+}
+
+/* ---------- 4) منع الخروج من الشاشة وتراكب الكلمات ---------- */
+html body .ec-size .ec-store.ec-store__cart-page,
+html body .ec-size .ec-store.ec-store__checkout-page {
+  overflow-wrap: anywhere !important;
+  word-break: normal !important;
+}
+html body .ec-size .ec-store.ec-store__cart-page input,
+html body .ec-size .ec-store.ec-store__checkout-page input,
+html body .ec-size .ec-store.ec-store__checkout-page select,
+html body .ec-size .ec-store.ec-store__checkout-page textarea {
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* ---------- 5) أحجام خطوط معتدلة على الجوال ---------- */
+@media (max-width: 600px) {
+  html body .ec-size .ec-store.ec-store__cart-page .page-title__name,
+  html body .ec-size .ec-store.ec-store__checkout-page .page-title__name {
+    font-size: 22px !important;
+    line-height: 1.4 !important;
+  }
+  html body .ec-size .ec-store.ec-store__cart-page,
+  html body .ec-size .ec-store.ec-store__checkout-page {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+  }
+}
+
+/* ---------- 6) السلة الفارغة: نص فاتح على الخلفية الداكنة ---------- */
+html body .ec-size .ec-store.ec-store__cart-page:has(.ec-cart--empty) .page-title__name,
+html body .ec-size .ec-store.ec-store__cart-page:has(.ec-cart--empty) .ec-cart__message {
+  color: #FFFFFF !important;
+}
+html body .ec-size .ec-store.ec-store__cart-page:has(.ec-cart--empty) .ec-breadcrumbs a,
+html body .ec-size .ec-store.ec-store__cart-page:has(.ec-cart--empty) .ec-breadcrumbs span {
+  color: #B7D6DB !important;
+  opacity: 1 !important;
+}
+html body .ec-size .ec-store.ec-store__cart-page:has(.ec-cart--empty) .ec-page-title {
+  padding: 0 16px !important;
+}
