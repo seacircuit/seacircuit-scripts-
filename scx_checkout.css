@@ -1,7 +1,8 @@
 /* =========================================================
    scx_checkout.css — السلة والدفع وصفحة الشكر (seacircuitkw.store)
    v1 — 12/12/2026 — مسار المنصات
-   v2 — 13/12/2026 — إصلاح انكسار الإجمالي على الجوال (وضع Zoom)
+   v2 — 13/12/2026 — إصلاح انكسار الإجمالي على الجوال (وضع Zoom) وفواصل مسار التنقل
+   v3 — 13/12/2026 — زر Add to bag في صفحات المنتجات (آيفون)
    يُحمّل بسطر @import في أعلى صندوق CSS الموقع.
    كل القواعد محصورة في صفحات السلة والدفع فقط.
    ========================================================= */
@@ -101,6 +102,21 @@ html body .ec-size .ec-store.ec-store__checkout-page .ec-breadcrumbs .breadcrumb
     font-size: 15px !important;
     line-height: 1.6 !important;
   }
+}
+
+/* ---------- 7) زر «Add to bag» في صفحات المنتجات (v3، 13/12) ----------
+   على آيفون ظهر مستطيلاً أبيض بلا نص: قاعدة قديمة في صندوق CSS تجعل نص الأزرار
+   أبيض (-webkit-text-fill-color)، وقاعدة scx_de26 التي تلوّن الزر مشروطة بـ :has(.scx)
+   ولا تُطبَّق على Safari (الأرجح لأن الوصف يُحمَّل بعد الزر). هنا بلا :has. */
+html body .ec-size .ec-store.ec-store__product-page .details-product-purchase__add-to-bag .form-control__button {
+  background: #B7D6DB !important;
+  border: 1px solid #B7D6DB !important;
+  border-radius: 0 !important;
+  color: #15181A !important;
+}
+html body .ec-size .ec-store.ec-store__product-page .details-product-purchase__add-to-bag .form-control__button * {
+  color: #15181A !important;
+  -webkit-text-fill-color: #15181A !important;
 }
 
 /* ---------- 6) السلة الفارغة: نص فاتح على الخلفية الداكنة ---------- */
