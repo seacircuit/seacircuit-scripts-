@@ -6,6 +6,8 @@
    v4 — 13/12/2026 — خط واحد (Changa) وسلّم أحجام موحّد، بطاقة التوصيل بعرض كامل،
         خيارات الدفع، منع الانزياح الأفقي، إخفاء الواتساب في السلة والدفع،
         رسائل الخطأ أوضح، علامة × بلا تلوين
+   v5 — 13/12/2026 — مربع «أبقني على اطلاع» بمحاذاة يمين، واسم «شركة سي سيركت» في الفوتر
+        بحروف متصلة (التباعد بين الحروف كان يقطّع العربي) وبخط Changa بدل Cairo
    يُحمّل بسطر @import في أعلى صندوق CSS الموقع.
    كل القواعد محصورة في صفحات السلة والدفع فقط.
    ========================================================= */
@@ -296,4 +298,24 @@ html body .ec-size .ec-store .ec-cart-item__count,
 html body .ec-size .ec-store .ec-cart-item__count * {
   color: #111111 !important;
   -webkit-tap-highlight-color: transparent !important;
+}
+
+/* =========================================================
+   v5 (13/12/2026)
+   ========================================================= */
+
+/* ---------- 16) مربع «أبقني على اطلاع بآخر الأخبار»: كان النص محاذى يساراً ---------- */
+html body .ec-size .ec-store .ec-cart__agreement .form-control--checkbox,
+html body .ec-size .ec-store .ec-cart__agreement .form-control__inline-label,
+html body .ec-size .ec-store .ec-cart__agreement label {
+  text-align: right !important;
+}
+
+/* ---------- 17) الفوتر العربي (footer.js، #sc-v135) — كل صفحات الموقع ----------
+   التباعد بين الحروف (letter-spacing) يفصل الحروف العربية عن بعضها،
+   فظهرت «شركة سي سيركت» متقطعة. نلغيه في الجزء العربي ونضع Changa بدل Cairo. */
+#sc-v135 .b-ar,
+#sc-v135 .b-ar * {
+  letter-spacing: 0 !important;
+  font-family: 'ChangaX', 'Quantico', sans-serif !important;
 }
