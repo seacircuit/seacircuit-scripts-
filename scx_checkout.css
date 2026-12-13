@@ -3,6 +3,9 @@
    v1 — 12/12/2026 — مسار المنصات
    v2 — 13/12/2026 — إصلاح انكسار الإجمالي على الجوال (وضع Zoom) وفواصل مسار التنقل
    v3 — 13/12/2026 — زر Add to bag في صفحات المنتجات (آيفون)
+   v4 — 13/12/2026 — خط واحد (Changa) وسلّم أحجام موحّد، بطاقة التوصيل بعرض كامل،
+        خيارات الدفع، منع الانزياح الأفقي، إخفاء الواتساب في السلة والدفع،
+        رسائل الخطأ أوضح، علامة × بلا تلوين
    يُحمّل بسطر @import في أعلى صندوق CSS الموقع.
    كل القواعد محصورة في صفحات السلة والدفع فقط.
    ========================================================= */
@@ -131,4 +134,166 @@ html body .ec-size .ec-store.ec-store__cart-page:has(.ec-cart--empty) .ec-breadc
 }
 html body .ec-size .ec-store.ec-store__cart-page:has(.ec-cart--empty) .ec-page-title {
   padding: 0 16px !important;
+}
+
+/* =========================================================
+   v4 (13/12/2026)
+   ========================================================= */
+
+/* ---------- 8) خط واحد للسلة والدفع ----------
+   لتغيير الخط لاحقاً (هوية سي سيركت الجديدة): عدّل السطر --scx-co-font فقط.
+   ChangaX و OxaX معرّفان في scx_de26.css (Changa للعربي، Oxanium للاتيني). */
+html body .ec-size .ec-store.ec-store__cart-page,
+html body .ec-size .ec-store.ec-store__checkout-page {
+  --scx-co-font: 'ChangaX', 'OxaX', sans-serif;
+  --scx-co-num: 'Orbitron', 'ChangaX', sans-serif;
+}
+html body .ec-size .ec-store.ec-store__cart-page,
+html body .ec-size .ec-store.ec-store__cart-page *,
+html body .ec-size .ec-store.ec-store__checkout-page,
+html body .ec-size .ec-store.ec-store__checkout-page * {
+  font-family: var(--scx-co-font) !important;
+}
+/* الأسعار تبقى بخط الأرقام كما في صفحات المنتجات */
+html body .ec-size .ec-store.ec-store__cart-page .ec-cart-item__price-inner,
+html body .ec-size .ec-store.ec-store__cart-page .ec-cart-summary__total,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-cart-item__price-inner,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-cart-summary__total {
+  font-family: var(--scx-co-num) !important;
+}
+
+/* ---------- 9) سلّم أحجام موحّد ---------- */
+html body .ec-size .ec-store.ec-store__cart-page .ec-cart-step__title,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-cart-step__title,
+html body .ec-size .ec-store.ec-store__cart-page .ec-cart-next__header,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-cart-next__header {
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  line-height: 1.5 !important;
+}
+html body .ec-size .ec-store.ec-store__cart-page .ec-form__title,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-form__title,
+html body .ec-size .ec-store.ec-store__cart-page .ec-cart-item__title,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-cart-item__title,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-radiogroup__title,
+html body .ec-size .ec-store.ec-store__cart-page b,
+html body .ec-size .ec-store.ec-store__checkout-page b {
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1.6 !important;
+}
+html body .ec-size .ec-store.ec-store__cart-page .ec-cart-summary__cell,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-cart-summary__cell,
+html body .ec-size .ec-store.ec-store__cart-page .breadcrumbs__link,
+html body .ec-size .ec-store.ec-store__checkout-page .breadcrumbs__link,
+html body .ec-size .ec-store.ec-store__cart-page .ec-cart-option,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-cart-option {
+  font-size: 15px !important;
+}
+html body .ec-size .ec-store.ec-store__cart-page .ec-cart-summary__row--total .ec-cart-summary__cell:not(.ec-cart-summary__price),
+html body .ec-size .ec-store.ec-store__checkout-page .ec-cart-summary__row--total .ec-cart-summary__cell:not(.ec-cart-summary__price) {
+  font-size: 17px !important;
+  font-weight: 700 !important;
+}
+html body .ec-size .ec-store.ec-store__cart-page .ec-cart-step__text,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-cart-step__text,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-radiogroup__text,
+html body .ec-size .ec-store.ec-store__cart-page .ec-text-muted,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-text-muted {
+  font-size: 13.5px !important;
+  line-height: 1.7 !important;
+}
+html body .ec-size .ec-store.ec-store__cart-page .form-control__button-text,
+html body .ec-size .ec-store.ec-store__checkout-page .form-control__button-text {
+  font-size: 16px !important;
+  font-weight: 700 !important;
+}
+/* مسار التنقل: لا تنكسر «سلة التسوق» إلى سطرين */
+html body .ec-size .ec-store.ec-store__cart-page .breadcrumbs__link,
+html body .ec-size .ec-store.ec-store__checkout-page .breadcrumbs__link {
+  white-space: nowrap !important;
+}
+
+/* ---------- 10) بطاقة طريقة التوصيل: الوصف بعرض البطاقة والسعر تحته ---------- */
+html body .ec-size .ec-store.ec-store__checkout-page .ec-radiogroup__body {
+  display: block !important;
+  flex: 1 1 0% !important;
+  min-width: 0 !important;
+  padding-inline-end: 12px !important;
+  box-sizing: border-box !important;
+}
+html body .ec-size .ec-store.ec-store__checkout-page .ec-radiogroup__container {
+  width: auto !important;
+  max-width: 100% !important;
+}
+html body .ec-size .ec-store.ec-store__checkout-page .ec-radiogroup__data {
+  width: auto !important;
+  margin-top: 6px !important;
+  text-align: right !important;
+}
+
+/* ---------- 11) خيارات الدفع: محاذاة يمين، والشعارات تلتف داخل البطاقة ---------- */
+html body .ec-size .ec-store.ec-store__checkout-page .ec-radiogroup__title {
+  text-align: right !important;
+  flex-wrap: wrap !important;
+  justify-content: flex-start !important;
+  row-gap: 6px !important;
+}
+html body .ec-size .ec-store.ec-store__checkout-page .sc-hesabe-container,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-cart-accept__icons {
+  flex-wrap: wrap !important;
+  gap: 6px !important;
+  max-width: 100% !important;
+  padding-inline-end: 8px !important;
+  box-sizing: border-box !important;
+}
+
+/* خيار «ديمة»: قاعدة قديمة في صندوق CSS تحجز 145px لشعار لم يعد موجوداً وتحاذي النص يساراً،
+   فصار الاسم عموداً ضيقاً مكسور الحروف. نلغي الحجز ونحاذي يميناً. */
+html body .ec-size .ec-store label.ec-radiogroup__item--app_id-custom-app-111279331-1,
+html body .ec-size .ec-store label.ec-radiogroup__item--app_id-custom-app-111279331-1 .ec-radiogroup__body,
+html body .ec-size .ec-store label.ec-radiogroup__item--app_id-custom-app-111279331-1 .ec-radiogroup__title {
+  text-align: right !important;
+}
+html body .ec-size .ec-store label.ec-radiogroup__item--app_id-custom-app-111279331-1 .ec-radiogroup__item-wrap {
+  padding-right: 0 !important;
+  padding-left: 0 !important;
+  text-align: right !important;
+}
+
+/* ---------- 12) منع انزياح الصفحة أفقياً (التقويم كان يخرج عن الشاشة) ---------- */
+html:has(.ec-store__checkout-page),
+html:has(.ec-store__checkout-page) body,
+html:has(.ec-store__cart-page),
+html:has(.ec-store__cart-page) body {
+  overflow-x: clip !important;
+}
+.ec-pika-single {
+  max-width: calc(100vw - 16px) !important;
+  box-sizing: border-box !important;
+}
+
+/* ---------- 13) إخفاء زر الواتساب العائم في السلة والدفع فقط ---------- */
+body:has(.ec-store__cart-page) .ins-contacts-widget,
+body:has(.ec-store__checkout-page) .ins-contacts-widget {
+  display: none !important;
+}
+
+/* ---------- 14) رسائل الخطأ: أكبر وأوضح ---------- */
+html body .ec-size .ec-store.ec-store__checkout-page .form__msg--error,
+html body .ec-size .ec-store.ec-store__cart-page .form__msg--error {
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  color: #C0261A !important;
+  background: #FDECEA !important;
+  padding: 8px 12px !important;
+  margin-top: 8px !important;
+  border-radius: 6px !important;
+}
+
+/* ---------- 15) علامة × في الملخص: كمية وليست زر حذف، فلا تتلوّن باللمس ---------- */
+html body .ec-size .ec-store .ec-cart-item__count,
+html body .ec-size .ec-store .ec-cart-item__count * {
+  color: #111111 !important;
+  -webkit-tap-highlight-color: transparent !important;
 }
