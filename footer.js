@@ -201,8 +201,7 @@
         p.innerHTML = "<b>موقع الاستلام</b>";
       } else if (t === "Business hours") {
         p.innerHTML = "<b>ساعات العمل</b>";
-      } else if (/AM|PM/.test(t) && /Mon|Fri|Wed|Sun|Sat|Thu/.test(t)) {
-        p.textContent = "الأحد - الأربعاء 11ص-7م، الخميس والجمعة 10ص-10م، السبت 10ص-7م";
+     
       }
     });
   }
