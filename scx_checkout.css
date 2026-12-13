@@ -1,6 +1,7 @@
 /* =========================================================
    scx_checkout.css — السلة والدفع وصفحة الشكر (seacircuitkw.store)
    v1 — 12/12/2026 — مسار المنصات
+   v2 — 13/12/2026 — إصلاح انكسار الإجمالي على الجوال (وضع Zoom)
    يُحمّل بسطر @import في أعلى صندوق CSS الموقع.
    كل القواعد محصورة في صفحات السلة والدفع فقط.
    ========================================================= */
@@ -55,10 +56,23 @@ html body .ec-size.ec-size--s:not(.ec-size--l) .ec-store.ec-store__checkout-page
 }
 
 /* ---------- 4) منع الخروج من الشاشة وتراكب الكلمات ---------- */
+/* v2 (13/12): break-word بدل anywhere — anywhere كسر «TOTAL» و«KD17.950» في جدول الإجمالي */
 html body .ec-size .ec-store.ec-store__cart-page,
 html body .ec-size .ec-store.ec-store__checkout-page {
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
   word-break: normal !important;
+}
+/* جدول الإجمالي: العنوان والمبلغ لا ينكسران */
+html body .ec-size .ec-store .ec-cart-summary__title,
+html body .ec-size .ec-store .ec-cart-summary__price,
+html body .ec-size .ec-store .ec-cart-summary__total {
+  white-space: nowrap !important;
+  overflow-wrap: normal !important;
+}
+@media (max-width: 600px) {
+  html body .ec-size .ec-store .ec-cart-summary__row--total .ec-cart-summary__total {
+    font-size: 24px !important;
+  }
 }
 html body .ec-size .ec-store.ec-store__cart-page input,
 html body .ec-size .ec-store.ec-store__checkout-page input,
@@ -66,6 +80,13 @@ html body .ec-size .ec-store.ec-store__checkout-page select,
 html body .ec-size .ec-store.ec-store__checkout-page textarea {
   max-width: 100% !important;
   box-sizing: border-box !important;
+}
+
+/* فواصل مسار التنقل «/» كانت بيضاء على البطاقة البيضاء فاختفت (v2) */
+html body .ec-size .ec-store.ec-store__cart-page:not(:has(.ec-cart--empty)) .ec-breadcrumbs .breadcrumbs__delimiter,
+html body .ec-size .ec-store.ec-store__checkout-page .ec-breadcrumbs .breadcrumbs__delimiter {
+  color: #9AA3A6 !important;
+  opacity: 1 !important;
 }
 
 /* ---------- 5) أحجام خطوط معتدلة على الجوال ---------- */
