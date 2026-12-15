@@ -184,7 +184,7 @@ html .ec-size .ec-store .scx .scx-pc-cut .ly.L6{fill:#2C3236}
 html .ec-size .ec-store .scx .scx-pc-cut .ly.L7{fill:#FF3300}
 html .ec-size .ec-store .scx .scx-pc-cut .cp .ld{stroke:#FFFFFF}
 html .ec-size .ec-store .scx .scx-pc-cut .cp circle{fill:#0D0F10}
-html .ec-size .ec-store .scx .scx-pc-cut:has(.c3:hover,html .c3:focus) .L3,html .ec-size .ec-store .scx .scx-pc-cut:has(.c4:hover,html .c4:focus) .L4,html .ec-size .ec-store .scx .scx-pc-cut:has(.c5:hover,html .c5:focus) .L5,html .ec-size .ec-store .scx .scx-pc-cut:has(.c6:hover,html .c6:focus) .L6,html .ec-size .ec-store .scx .scx-pc-cut:has(.c7:hover,html .c7:focus) .L7{filter:none}
+html .ec-size .ec-store .scx .scx-pc-cut:has(.c3:hover,.c3:focus) .L3,html .ec-size .ec-store .scx .scx-pc-cut:has(.c4:hover,.c4:focus) .L4,html .ec-size .ec-store .scx .scx-pc-cut:has(.c5:hover,.c5:focus) .L5,html .ec-size .ec-store .scx .scx-pc-cut:has(.c6:hover,.c6:focus) .L6,html .ec-size .ec-store .scx .scx-pc-cut:has(.c7:hover,.c7:focus) .L7{filter:drop-shadow(0 0 6px rgba(183,214,219,.85)) brightness(1.15)}
 html .ec-size .ec-store .scx .scx-pc-len{background:#0D0F10;border:1px solid #2C3236}
 html .ec-size .ec-store .scx .scx-pc-len .bar{background:#15181A}
 html .ec-size .ec-store .scx .scx-pc-len .br i{background:repeating-linear-gradient(135deg,#FF3300 0 6px,#FF3300 6px 9px,#FF3300 9px 14px);box-shadow:0 0 12px rgba(255,255,255,0.55)}
@@ -311,4 +311,12 @@ html body.ecwid-lang-ar .ec-size .ec-store{direction:rtl!important;text-align:ri
 html body.ecwid-lang-ar .ec-size .ec-store .scx.scx-ltr{direction:ltr!important;text-align:left}
 html body.ecwid-lang-ar .ec-size .ec-store.ec-store__product-page .product-details__sidebar,html body.ecwid-lang-ar .ec-size .ec-store.ec-store__product-page .product-details__product-description-title,html body.ecwid-lang-ar .ec-size .ec-store.ec-store__product-page .product-details__description .product-details-module__title{direction:rtl!important;text-align:right!important}
 
+
+/* ===== SCX-DE26 fix 15/12/2026 — Paracord page: --scx-org is white in DE26, so badges that used it as a fill became white-on-white. Restyled to match the DE26 photo pins (dark chip, white number) and the drawing hover (#B7D6DB) — no extra orange ===== */
+html .ec-size .ec-store .scx .scx-pc-one .pn{border:2px dashed #FFFFFF!important;border-radius:50%!important;background:rgba(21,24,26,.85)!important;color:#FFFFFF!important;box-shadow:none!important}
+html .ec-size .ec-store .scx .scx-pc-one .cap span{color:#FFFFFF!important;text-shadow:0 1px 3px rgba(0,0,0,.85)}
+html .ec-size .ec-store .scx .scx-pc-one .cap i{background:rgba(21,24,26,.85)!important;border:1.5px dashed #FFFFFF;color:#FFFFFF!important;line-height:19px!important}
+html .ec-size .ec-store .scx .scx-pc-cut:has(.c3:hover,.c3:focus) .q3 .n,html .ec-size .ec-store .scx .scx-pc-cut:has(.c4:hover,.c4:focus) .q4 .n,html .ec-size .ec-store .scx .scx-pc-cut:has(.c5:hover,.c5:focus) .q5 .n,html .ec-size .ec-store .scx .scx-pc-cut:has(.c6:hover,.c6:focus) .q6 .n,html .ec-size .ec-store .scx .scx-pc-cut:has(.c7:hover,.c7:focus) .q7 .n{background:#B7D6DB!important;border-color:#B7D6DB!important;color:#15181A!important}
+html .ec-size .ec-store .scx .scx-pc-cut:has(.c3:hover,.c3:focus) .q3,html .ec-size .ec-store .scx .scx-pc-cut:has(.c4:hover,.c4:focus) .q4,html .ec-size .ec-store .scx .scx-pc-cut:has(.c5:hover,.c5:focus) .q5,html .ec-size .ec-store .scx .scx-pc-cut:has(.c6:hover,.c6:focus) .q6,html .ec-size .ec-store .scx .scx-pc-cut:has(.c7:hover,.c7:focus) .q7{background:rgba(183,214,219,.07)}
+/* ===== end fix 15/12 ===== */
 /* ===================== end SCX-DE26 ===================== */
