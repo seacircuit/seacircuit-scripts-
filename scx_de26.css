@@ -336,4 +336,36 @@ html .ec-size .ec-store .form-control__button-svg .svg-icon{filter:none!importan
 html .ec-size .ec-store .product-details__product-loyalty svg,html .ec-size .ec-store .product-details__product-loyalty svg *{fill:#B7D6DB!important}
 html .ec-size .ec-store .ui-tooltip-helper svg,html .ec-size .ec-store .ui-tooltip-helper svg *{fill:#B7D6DB!important}
 /* ===== end fix 17/12 (d) ===== */
+/* ===== fix 17/12 (e): ترتيب السلة وخطوات الدفع ===== */
+html#ecwid_html body#ecwid_body .ins-tile__wrap:has(.ec-cart),html#ecwid_html body#ecwid_body .ecwid:has(.ec-cart),html#ecwid_html body#ecwid_body .ecwid-productBrowser:has(.ec-cart){background:transparent!important}
+html#ecwid_html body#ecwid_body .ins-tile--product-browser:has(.ec-cart) .ins-tile__wrap{margin-top:32px!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart{gap:24px!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__body,html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__sidebar{padding:0!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__body-inner,html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__sidebar-inner{border-radius:16px!important;padding:26px 24px!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart-item__wrap-secondary{flex-direction:column!important;align-items:flex-start!important;gap:6px!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart-item__count,html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart-item__price{margin:0!important;width:auto!important;text-align:start!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart-summary__total{color:#15181A!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart-shopping__wrap .ec-link,html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart-shopping__wrap .form-control__button{background:transparent!important;color:#15181A!important;border:1.5px solid #15181A!important;box-shadow:none!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart-shopping__wrap .ec-link *{color:#15181A!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-related-products__title{color:#FFFFFF!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__buy-and-save{border:0!important;background:#F4F5F6!important;border-radius:12px!important;padding:14px 16px!important;margin-top:16px!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__buy-and-save .ec-cart__loyalty{border:0!important;background:transparent!important;padding:0!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__button--checkout .form-control__button,html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-form__row--continue .form-control__button{background:#15181A!important;border-color:#15181A!important;border-radius:10px!important;box-shadow:none!important;outline:0!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart-step__wrap{border:0!important;box-shadow:none!important;background:transparent!important;padding:14px 0!important;margin-bottom:0!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart-step__wrap .ec-cart-step__wrap{padding:0!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__step{margin:8px 0!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-tabs__tab{border-radius:12px!important;box-shadow:none!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-tabs__tab--active{border:2px solid #15181A!important;background:#F4F5F6!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-tabs__tab--active *{color:#15181A!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-tabs__tab:not(.ec-tabs__tab--active):hover{background:#F4F5F6!important;border-color:#8A9095!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-tabs__tab:not(.ec-tabs__tab--active):hover *{color:#15181A!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-radiogroup__item--checked{background-color:#F4F5F6!important;border:2px solid #15181A!important;box-shadow:none!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart-step__section--description{background:#F4F5F6!important;border-radius:12px!important;padding:18px 20px!important;margin-top:16px!important;line-height:1.9!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart-step__section--description strong,html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart-step__section--description a,html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart-step__section--description a *{color:#15181A!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart-step__section--description a{text-decoration:underline!important;text-underline-offset:3px}
+@media (max-width:767px){html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__sidebar{margin-bottom:16px!important}html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__body-inner,html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__sidebar-inner{padding:22px 18px!important}}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__cert{padding:0!important;width:auto!important;align-items:center!important;gap:10px!important;margin-bottom:14px!important;line-height:1.6!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__cert>svg{margin:0!important;flex:0 0 auto!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__agreement .form-control__checkbox-wrap{padding:0!important;margin-inline-end:10px!important}
+/* ===== end fix 17/12 (e) ===== */
 /* ===================== end SCX-DE26 ===================== */
