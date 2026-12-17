@@ -368,4 +368,10 @@ html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__cert{paddi
 html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__cert>svg{margin:0!important;flex:0 0 auto!important}
 html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-cart__agreement .form-control__checkbox-wrap{padding:0!important;margin-inline-end:10px!important}
 /* ===== end fix 17/12 (e) ===== */
+/* ===== fix 17/12 (f): جرس «نبّهني» داخل الزر في العربي ===== */
+html#ecwid_html[lang="ar"] body#ecwid_body .ec-size .ec-store .form-control__button--icon-prepend{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:10px!important;direction:rtl!important}
+html#ecwid_html[lang="ar"] body#ecwid_body .ec-size .ec-store .form-control__button--icon-prepend .form-control__button-svg{margin:0!important;display:inline-flex!important;order:0!important}
+html#ecwid_html[lang="ar"] body#ecwid_body .ec-size .ec-store .form-control__button--icon-prepend .form-control__button-text{order:1!important}
+html#ecwid_html[lang="ar"] body#ecwid_body .ec-size .ec-store .form-control__button--icon-prepend .form-control__button-svg .svg-icon{position:static!important;margin:0!important;left:auto!important;right:auto!important}
+/* ===== end fix 17/12 (f) ===== */
 /* ===================== end SCX-DE26 ===================== */
