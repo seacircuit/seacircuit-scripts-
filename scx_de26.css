@@ -325,4 +325,10 @@ html .ec-size .ec-store .scx .scx-cb-map:has(.p1:hover,.p1:focus) .q1,html .ec-s
 html .ec-size .ec-store .scx .scx-cb-map:has(.p1:hover,.p1:focus) .q1 .ic em,html .ec-size .ec-store .scx .scx-cb-map:has(.p2:hover,.p2:focus) .q2 .ic em,html .ec-size .ec-store .scx .scx-cb-map:has(.p3:hover,.p3:focus) .q3 .ic em,html .ec-size .ec-store .scx .scx-cb-map:has(.p4:hover,.p4:focus) .q4 .ic em,html .ec-size .ec-store .scx .scx-cb-map:has(.p5:hover,.p5:focus) .q5 .ic em{background:#B7D6DB!important;border-color:#B7D6DB!important;color:#15181A!important}
 html .ec-size .ec-store .scx .scx-cb-map:has(.q1:hover) .p1,html .ec-size .ec-store .scx .scx-cb-map:has(.q2:hover) .p2,html .ec-size .ec-store .scx .scx-cb-map:has(.q3:hover) .p3,html .ec-size .ec-store .scx .scx-cb-map:has(.q4:hover) .p4,html .ec-size .ec-store .scx .scx-cb-map:has(.q5:hover) .p5{background:#B7D6DB!important;border-color:#B7D6DB!important;color:#15181A!important}
 /* ===== end fix 15/12 (b) ===== */
+/* ===== SCX-DE26 fix 17/12/2026 (c) — Spectre USB-C tag (white on white) + "What Sea Circuit Adds" as 2 columns ===== */
+html .ec-size .ec-store .scx .scx-sp-port .tg.c{background:#B7D6DB!important;color:#15181A!important}
+html .ec-size .ec-store .scx .scx-sp-port .tg.c::after{background:#B7D6DB!important}
+html .ec-size .ec-store .scx .scx-svc{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+html .ec-size .ec-store .scx .scx-svc>div:last-child:nth-child(odd){grid-column:1/-1}
+/* ===== end fix 17/12 (c) ===== */
 /* ===================== end SCX-DE26 ===================== */
