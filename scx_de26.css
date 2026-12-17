@@ -405,3 +405,9 @@ html#ecwid_html body#ecwid_body #sc-v135 .sc-u a:hover{text-shadow:none!importan
 html#ecwid_html body#ecwid_body #sc-deema-badge{border-color:rgba(183,214,219,.55)!important;box-shadow:none!important}
 /* ===== end fix 17/12 (h) ===== */
 /* ===================== end SCX-DE26 ===================== */
+
+/* fix 17/12 (i): mobile — "What Sea Circuit adds" service boxes one per row (2-col squeezed text) */
+@media (max-width:600px){
+html#ecwid_html body#ecwid_body .ec-size .ec-store .scx .scx-svc{grid-template-columns:minmax(0,1fr)!important;gap:8px!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .scx .scx-svc>div{padding:12px 14px!important}
+}
