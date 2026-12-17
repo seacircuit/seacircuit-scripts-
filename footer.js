@@ -58,7 +58,9 @@
     var items = document.querySelectorAll(".ec-radiogroup__item");
     items.forEach(function(item) {
       var text = item.textContent || "";
-      if (text.indexOf("Hesabe") === -1 && text.indexOf("حسابي") === -1) return;
+      // 17/12: التعرّف بصنف Ecwid الثابت أولاً، لأن اسم البوابة الظاهر صار «الدفع الإلكتروني»
+      var isHesabe = item.className.indexOf("ec-radiogroup__item--Hesabe") !== -1 || text.indexOf("Hesabe") !== -1 || text.indexOf("حسابي") !== -1;
+      if (!isHesabe) return;
 
       var titleContainer = item.querySelector(".ec-radiogroup__title");
       if (!titleContainer) return;
