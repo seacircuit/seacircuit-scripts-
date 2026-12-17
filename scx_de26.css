@@ -373,5 +373,7 @@ html#ecwid_html[lang="ar"] body#ecwid_body .ec-size .ec-store .form-control__but
 html#ecwid_html[lang="ar"] body#ecwid_body .ec-size .ec-store .form-control__button--icon-prepend .form-control__button-svg{margin:0!important;display:inline-flex!important;order:0!important}
 html#ecwid_html[lang="ar"] body#ecwid_body .ec-size .ec-store .form-control__button--icon-prepend .form-control__button-text{order:1!important}
 html#ecwid_html[lang="ar"] body#ecwid_body .ec-size .ec-store .form-control__button--icon-prepend .form-control__button-svg .svg-icon{position:static!important;margin:0!important;left:auto!important;right:auto!important}
+/* إخفاء عنوان «نفدت الكمية» المكرر فوق «نبّهني» (الشارة الحمراء تبقى) */
+html#ecwid_html body#ecwid_body .ec-size .ec-store .product-details .details-product-purchase__sold-out{display:none!important}
 /* ===== end fix 17/12 (f) ===== */
 /* ===================== end SCX-DE26 ===================== */
