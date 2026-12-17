@@ -411,3 +411,14 @@ html#ecwid_html body#ecwid_body #sc-deema-badge{border-color:rgba(183,214,219,.5
 html#ecwid_html body#ecwid_body .ec-size .ec-store .scx .scx-svc{grid-template-columns:minmax(0,1fr)!important;gap:8px!important}
 html#ecwid_html body#ecwid_body .ec-size .ec-store .scx .scx-svc>div{padding:12px 14px!important}
 }
+
+/* fix 18/12 (j): remove darker panel behind store/category content + visible sort arrow */
+html#ecwid_html body#ecwid_body .ins-tile--product-browser .ins-tile__wrap,
+html#ecwid_html body#ecwid_body .ins-tile--product-browser .ecwid,
+html#ecwid_html body#ecwid_body .ins-tile--product-browser .ecwid-productBrowser,
+html#ecwid_html body#ecwid_body .ins-tile--product-browser .ec-store{background:transparent!important;background-color:transparent!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid__sort label{color:#B7D6DB!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid__sort .form-control__arrow,
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid__sort .form-control__arrow svg{color:#B7D6DB!important;fill:none!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid__sort .form-control__arrow svg path{stroke:#B7D6DB!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid__sort .form-control__arrow{margin-inline-start:6px!important;vertical-align:middle!important}
