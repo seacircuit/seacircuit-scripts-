@@ -331,4 +331,9 @@ html .ec-size .ec-store .scx .scx-sp-port .tg.c::after{background:#B7D6DB!import
 html .ec-size .ec-store .scx .scx-svc{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 html .ec-size .ec-store .scx .scx-svc>div:last-child:nth-child(odd){grid-column:1/-1}
 /* ===== end fix 17/12 (c) ===== */
+/* ===== SCX-DE26 fix 17/12/2026 (d) — dark icons on dark page: notify bell, loyalty reward and (i) tooltip ===== */
+html .ec-size .ec-store .form-control__button-svg .svg-icon{filter:none!important}
+html .ec-size .ec-store .product-details__product-loyalty svg,html .ec-size .ec-store .product-details__product-loyalty svg *{fill:#B7D6DB!important}
+html .ec-size .ec-store .ui-tooltip-helper svg,html .ec-size .ec-store .ui-tooltip-helper svg *{fill:#B7D6DB!important}
+/* ===== end fix 17/12 (d) ===== */
 /* ===================== end SCX-DE26 ===================== */
