@@ -384,4 +384,24 @@ html#ecwid_html[lang="en"] body#ecwid_body .ec-size .ec-store .ec-cart .ec-radio
 html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-radiogroup__item--Hesabe .sc-hesabe-container img[src*="paypal"]{position:absolute!important;opacity:0!important;pointer-events:none!important;width:0!important}
 @media (max-width:600px){html#ecwid_html body#ecwid_body .ec-size .ec-store .ec-cart .ec-radiogroup__item--Hesabe .ec-radiogroup__title .sc-hesabe-container{order:4!important;flex:0 0 100%!important;justify-content:flex-start!important}}
 /* ===== end fix 17/12 (g) ===== */
+/* ===== fix 17/12 (h): صفحة المتجر وصفحات التصنيف والهيدر والفوتر — تهدئة الألوان وقراءة النصوص ===== */
+html#ecwid_html body#ecwid_body .ins-header__search-field{border-color:rgba(255,255,255,.18)!important}
+html#ecwid_html body#ecwid_body .ins-header__search-field:focus{border-color:#B7D6DB!important;outline:0!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .sc-category-hero-ar .sc-title{color:#FFFFFF!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .sc-category-hero-ar .sc-desc{color:#C9CED1!important;line-height:1.9!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .sc-category-hero-ar .sc-cyan,html#ecwid_html body#ecwid_body .ec-size .ec-store .sc-category-hero-ar .sc-orange{color:#FFFFFF!important;font-weight:700!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .sc-category-hero-ar .sc-footer{color:#9AA3A6!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid__categories::before{color:#FFFFFF!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid-product__price-value{color:#FFFFFF!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid-product__wrap-inner{flex-direction:column!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid-product__price{margin-top:auto!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .hc-product-rating__review-count::before{content:none!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .hc-product-rating__review-count{font-size:13px!important;color:#9AA3A6!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .hc-product-rating__text{color:#FFFFFF!important}
+html#ecwid_html body#ecwid_body #sc-v135{border-top:1px solid rgba(183,214,219,.35)!important;background:#0F1214!important}
+html#ecwid_html body#ecwid_body #sc-v135 .sc-t{text-shadow:none!important}
+html#ecwid_html body#ecwid_body #sc-v135 .sc-d{color:#9AA3A6!important}
+html#ecwid_html body#ecwid_body #sc-v135 .sc-u a:hover{text-shadow:none!important;color:#B7D6DB!important}
+html#ecwid_html body#ecwid_body #sc-deema-badge{border-color:rgba(183,214,219,.55)!important;box-shadow:none!important}
+/* ===== end fix 17/12 (h) ===== */
 /* ===================== end SCX-DE26 ===================== */

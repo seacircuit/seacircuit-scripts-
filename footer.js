@@ -241,8 +241,7 @@
 (function () {
   function highlightBlogLink() {
     document.querySelectorAll('a.ins-header__menu-link-title[href="/ar/blog"], a.ins-header__menu-link-title[href="/blog"]').forEach(function (link) {
-      link.style.setProperty("color", "#00e5ff", "important");
-      link.style.setProperty("font-weight", "700", "important");
+      // 17/12: أُلغي تلوين «المدونة» بالسماوي (#00e5ff لون ملغى) — يبقى مثل بقية روابط القائمة
     });
   }
   setInterval(highlightBlogLink, 800);
