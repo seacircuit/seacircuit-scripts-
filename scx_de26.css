@@ -446,3 +446,18 @@ html#ecwid_html body#ecwid_body .dx .dx-shop .dx-tabs label{font-size:14px!impor
 @media (max-width:600px){
 html#ecwid_html body#ecwid_body .dx .dx-shop .dx-tabs label{letter-spacing:.04em!important}
 }
+
+/* fix 27/12 (n): DE category tiles — DE 2026 identity (no red glow/stripes), titles fit on phones */
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid__categories{background:#15181A!important;border:1px solid rgba(183,214,219,.14)!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid__categories::before{font-family:'Oxanium',sans-serif!important;font-weight:700!important;color:#FFFFFF!important;letter-spacing:.22em!important}
+html#ecwid_html[lang^="ar"] body#ecwid_body .ec-size .ec-store .grid__categories::before{font-family:'Changa',sans-serif!important;letter-spacing:0!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid-category__card{border:1px solid rgba(183,214,219,.16)!important;background:#1B1F21!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid-category:hover .grid-category__card{border-color:#FF3300!important;box-shadow:none!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid-category__title,html#ecwid_html body#ecwid_body .ec-size .ec-store .grid-category__title-inner{font-family:'Oxanium',sans-serif!important;font-weight:700!important;font-size:18px!important;letter-spacing:.08em!important;white-space:normal!important;word-break:keep-all!important;overflow-wrap:normal!important;hyphens:none!important}
+html#ecwid_html[lang^="ar"] body#ecwid_body .ec-size .ec-store .grid-category__title,html#ecwid_html[lang^="ar"] body#ecwid_body .ec-size .ec-store .grid-category__title-inner{font-family:'Changa',sans-serif!important;letter-spacing:0!important;font-size:20px!important}
+@media (max-width:600px){
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid__categories{padding:52px 10px 14px!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid__categories::before{font-size:13px!important;letter-spacing:.16em!important}
+html#ecwid_html body#ecwid_body .ec-size .ec-store .grid-category__title,html#ecwid_html body#ecwid_body .ec-size .ec-store .grid-category__title-inner{font-size:14px!important;letter-spacing:.03em!important}
+html#ecwid_html[lang^="ar"] body#ecwid_body .ec-size .ec-store .grid-category__title,html#ecwid_html[lang^="ar"] body#ecwid_body .ec-size .ec-store .grid-category__title-inner{font-size:17px!important;letter-spacing:0!important}
+}
