@@ -422,3 +422,12 @@ html#ecwid_html body#ecwid_body .ec-size .ec-store .grid__sort .form-control__ar
 html#ecwid_html body#ecwid_body .ec-size .ec-store .grid__sort .form-control__arrow svg{color:#B7D6DB!important;fill:none!important}
 html#ecwid_html body#ecwid_body .ec-size .ec-store .grid__sort .form-control__arrow svg path{stroke:#B7D6DB!important}
 html#ecwid_html body#ecwid_body .ec-size .ec-store .grid__sort .form-control__arrow{margin-inline-start:6px!important;vertical-align:middle!important}
+
+/* fix 26/12 (k): homepage tabs (.dx-tabs) — labels must not shrink (Safari overlapped them); fit on mobile; "All products" underline spacing */
+html#ecwid_html body#ecwid_body .dx .dx-tabs label{flex:0 0 auto!important;min-width:max-content!important}
+html#ecwid_html body#ecwid_body .dx .dx-all{line-height:1.6!important;padding-bottom:4px!important;white-space:nowrap!important}
+@media (max-width:600px){
+html#ecwid_html body#ecwid_body .dx .dx-tabs{gap:18px!important;scrollbar-width:none!important}
+html#ecwid_html body#ecwid_body .dx .dx-tabs::-webkit-scrollbar{display:none!important}
+html#ecwid_html body#ecwid_body .dx .dx-tabs label{font-size:16px!important}
+}
