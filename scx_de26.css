@@ -431,3 +431,13 @@ html#ecwid_html body#ecwid_body .dx .dx-tabs{gap:18px!important;scrollbar-width:
 html#ecwid_html body#ecwid_body .dx .dx-tabs::-webkit-scrollbar{display:none!important}
 html#ecwid_html body#ecwid_body .dx .dx-tabs label{font-size:16px!important}
 }
+
+/* fix 27/12 (l): homepage tabs — 4th tab renamed "الإكسسوارات" (longer): fit 4 tabs on phones down to 360px */
+@media (max-width:600px){
+html#ecwid_html body#ecwid_body .dx .dx-shop .dx-tabs{gap:12px!important;justify-content:space-between!important}
+html#ecwid_html body#ecwid_body .dx .dx-shop .dx-tabs label{font-size:15px!important}
+}
+@media (max-width:380px){
+html#ecwid_html body#ecwid_body .dx .dx-shop .dx-tabs{gap:8px!important}
+html#ecwid_html body#ecwid_body .dx .dx-shop .dx-tabs label{font-size:14px!important}
+}
