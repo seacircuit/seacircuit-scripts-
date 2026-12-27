@@ -441,3 +441,8 @@ html#ecwid_html body#ecwid_body .dx .dx-shop .dx-tabs label{font-size:15px!impor
 html#ecwid_html body#ecwid_body .dx .dx-shop .dx-tabs{gap:8px!important}
 html#ecwid_html body#ecwid_body .dx .dx-shop .dx-tabs label{font-size:14px!important}
 }
+
+/* fix 27/12 (m): homepage tabs EN — tighter letter-spacing on phones so "ACCESSORIES" fits */
+@media (max-width:600px){
+html#ecwid_html body#ecwid_body .dx .dx-shop .dx-tabs label{letter-spacing:.04em!important}
+}
